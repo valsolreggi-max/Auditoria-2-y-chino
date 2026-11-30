@@ -100,21 +100,16 @@ export const BrandGallerySection: React.FC = () => {
     close: 'Cerrar',
   };
 
-  // Títulos de las fotos en chino (los demás idiomas usan el título original)
-  const zhTitles: Record<string, string> = {
-    'photo-1': '加拉夫的建筑与光线',
-    'photo-2': '地中海生活方式',
-    'photo-3': '面朝地中海的生活',
-    'photo-4': '锡切斯 · 海滨步道与文化',
-    'photo-5': '维拉诺瓦 · 充满生活气息的街道',
-    'photo-6': '库贝列斯 · 海滩与自然',
-    'photo-7': '库尼特 · 海边的宁静',
-    'photo-8': '塞古尔 · 渔港传统',
-    'photo-9': '卡拉费尔 · 海滨步道',
+  // Títulos de las fotos por idioma (el castellano usa el título original)
+  const translatedTitles: Record<string, string[]> = {
+    en: ['Architecture and light in the Garraf', 'Mediterranean lifestyle', 'Living by the Mediterranean', 'Sitges · Promenade & culture', 'Vilanova i la Geltrú · Lively streets', 'Cubelles · Beach & nature', 'Cunit · Calm by the sea', 'Segur de Calafell · Seafaring tradition', 'Calafell · Seafront promenade'],
+    de: ['Architektur und Licht im Garraf', 'Mediterrane Lebensart', 'Leben am Mittelmeer', 'Sitges · Promenade & Kultur', 'Vilanova i la Geltrú · Lebendige Straßen', 'Cubelles · Strand & Natur', 'Cunit · Ruhe am Meer', 'Segur de Calafell · Seefahrertradition', 'Calafell · Strandpromenade'],
+    fr: ['Architecture et lumière dans le Garraf', 'Art de vivre méditerranéen', 'Vivre face à la Méditerranée', 'Sitges · Promenade & culture', 'Vilanova i la Geltrú · Des rues pleines de vie', 'Cubelles · Plage & nature', 'Cunit · Le calme au bord de la mer', 'Segur de Calafell · Tradition maritime', 'Calafell · Promenade de bord de mer'],
+    zh: ['加拉夫的建筑与光线', '地中海生活方式', '面朝地中海的生活', '锡切斯 · 海滨步道与文化', '维拉诺瓦 · 充满生活气息的街道', '库贝列斯 · 海滩与自然', '库尼特 · 海边的宁静', '塞古尔 · 渔港传统', '卡拉费尔 · 海滨步道'],
   };
-  const photoTitle = (p: BrandPhoto) => (currentLanguage === 'zh' ? zhTitles[p.id] ?? p.title : p.title);
-  const categoryLabel = (id: string) =>
-    currentLanguage === 'zh' ? labels.categories.find((cat) => cat.id === id)?.label ?? id : id;
+  const photoTitle = (p: BrandPhoto) =>
+    translatedTitles[currentLanguage]?.[Number(p.id.replace('photo-', '')) - 1] ?? p.title;
+  const categoryLabel = (id: string) => labels.categories.find((cat) => cat.id === id)?.label ?? id;
 
   const filteredPhotos = selectedCategory === 'all'
     ? GALLERY_PHOTOS

@@ -9,7 +9,7 @@ export const en: BlogPostContent = {
   metaDescription:
     "Your landlord in Spain won't renew your lease? What to check before you move out: duration, notice, 2026 extensions, rent increases and clauses.",
   excerpt:
-    "A landlord who won't renew doesn't always mean you have to leave. How we review a rental contract in Spain, step by step, and what the law says in 2026.",
+    "A landlord who won't renew doesn't always mean you have to leave. How I review a rental contract in Spain, step by step, and what the law says in 2026.",
   authorRole: 'Qualified estate agent (API) and Spanish “Perito Judicial Inmobiliario” (real estate expert qualification)',
   readingTime: '10 min read',
   updatedLabel: 'Updated November 2026',
@@ -20,17 +20,17 @@ export const en: BlogPostContent = {
     },
     {
       type: 'p',
-      text: "I see it all the time: people who have lived in the same flat for years, never missing a payment, who get a message from the letting agency and start looking for another home without knowing the law may be on their side. Recently, when we reviewed one of these cases, we found rent increases above the legal limit and badly drafted contracts that, without anyone noticing, had cancelled out the original agreement. The result: the tenant was entitled to stay longer than she had been told. She stayed, and she got back what she had overpaid.",
+      text: "I see it all the time: people who have lived in the same flat for years, never missing a payment, who get a message from the letting agency and start looking for another home without knowing the law may be on their side. Recently, when I reviewed one of these cases, I found rent increases above the legal limit and badly drafted contracts that, without anyone noticing, had cancelled out the original agreement. The result: the tenant was entitled to stay longer than she had been told. She stayed, and she got back what she had overpaid.",
     },
     {
       type: 'p',
       text: "That is why, before you decide anything, it is worth reviewing the contract in order. A well-grounded letter that cites the relevant articles and points to the specific clauses often brings the other side to the negotiating table without going to court. And if a case does end up in court, I work with a lawyer I trust who specialises in property law.",
     },
 
-    { type: 'h2', text: 'How we review a rental contract, step by step' },
+    { type: 'h2', text: 'How I review a rental contract, step by step' },
     {
       type: 'p',
-      text: "When someone comes to us saying the landlord won't renew, we don't start with the latest message. We start at the beginning.",
+      text: "When someone comes to me saying the landlord won't renew, I don't start with the latest message. I start at the beginning.",
     },
     {
       type: 'ul',
@@ -149,7 +149,7 @@ export const en: BlogPostContent = {
     { type: 'h2', text: "Unfair clauses in Spanish rental contracts: what you signed that isn't valid" },
     {
       type: 'p',
-      text: 'Signing a clause does not make it valid. If it leaves you worse off than the law allows, it is treated as if it were not there. These are the ones we see most often:',
+      text: 'Signing a clause does not make it valid. If it leaves you worse off than the law allows, it is treated as if it were not there. These are the ones I see most often:',
     },
     {
       type: 'ul',

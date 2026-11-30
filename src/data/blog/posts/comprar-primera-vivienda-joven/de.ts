@@ -38,7 +38,7 @@ export const de: BlogPostContent = {
     },
     {
       type: 'p',
-      text: 'Wir gehen hier nicht ins Detail, aber der Wert lässt sich sehr leicht abfragen: Sie finden ihn im [Online-Portal des Katasters](https://www1.sedecatastro.gob.es/Accesos/SECAccvr.aspx) (*Sede Electrónica del Catastro*) unter *Valor de referencia*. Halten Sie die Katasternummer der Immobilie (ihre Kennung im Kataster) und Ihre spanische digitale Identifizierung bereit.',
+      text: 'Ich gehe hier nicht ins Detail, aber der Wert lässt sich sehr leicht abfragen: Sie finden ihn im [Online-Portal des Katasters](https://www1.sedecatastro.gob.es/Accesos/SECAccvr.aspx) (*Sede Electrónica del Catastro*) unter *Valor de referencia*. Halten Sie die Katasternummer der Immobilie (ihre Kennung im Kataster) und Ihre spanische digitale Identifizierung bereit.',
     },
 
     { type: 'h2', text: 'Welche Voraussetzungen müssen Sie für die 5 % erfüllen?' },

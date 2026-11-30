@@ -129,7 +129,7 @@ export const SobreMiPage: React.FC = () => {
                   {footer.cred2}
                 </h3>
                 <p className="text-xs text-[#5C574E] mt-0.5 font-sans leading-snug">
-                  {currentLanguage === 'zh' ? '房地产鉴定' : 'Inmobiliario'}
+                  {{ es: 'Diplomada', en: 'Diploma', de: 'Diplom', fr: 'Diplôme', zh: '文凭' }[currentLanguage]}
                 </p>
               </div>
             </div>
@@ -141,7 +141,7 @@ export const SobreMiPage: React.FC = () => {
               </div>
               <div>
                 <h3 className="font-serif text-base sm:text-lg text-[#24211D] font-medium tracking-wide">
-                  {currentLanguage === 'zh' ? '专长' : 'Especialista'}
+                  {{ es: 'Especialista', en: 'Specialist field', de: 'Spezialgebiet', fr: 'Spécialité', zh: '专长' }[currentLanguage]}
                 </h3>
                 <p className="text-xs text-[#5C574E] mt-0.5 font-sans leading-snug">
                   {footer.cred3}

@@ -9,7 +9,7 @@ export const fr: BlogPostContent = {
   metaDescription:
     'Votre propriétaire en Espagne ne veut pas renouveler votre bail ? Ce qu’il faut vérifier avant de partir : durée, préavis, prolongations 2026, hausses de loyer, clauses.',
   excerpt:
-    'Un propriétaire qui ne renouvelle pas ne signifie pas toujours qu’il faut partir. Comment nous examinons un bail en Espagne, étape par étape, et ce que dit la loi en 2026.',
+    'Un propriétaire qui ne renouvelle pas ne signifie pas toujours qu’il faut partir. Comment j’examine un bail en Espagne, étape par étape, et ce que dit la loi en 2026.',
   authorRole: 'Agente immobilière diplômée (API), qualification espagnole « Perito Judicial Inmobiliario »',
   readingTime: '10 min de lecture',
   updatedLabel: 'Mis à jour en novembre 2026',
@@ -20,17 +20,17 @@ export const fr: BlogPostContent = {
     },
     {
       type: 'p',
-      text: 'Je le vois souvent : des personnes qui vivent depuis des années dans le même logement, à jour de chaque loyer, reçoivent un message de l’agence et commencent à chercher ailleurs sans savoir que la loi peut être de leur côté. Récemment, en examinant l’un de ces cas, nous avons trouvé des hausses de loyer au-delà de la limite légale et des contrats mal rédigés qui, sans que personne ne s’en rende compte, annulaient l’accord initial. Résultat : la locataire avait droit à plus de temps dans le logement qu’on ne le lui avait dit. Elle est restée, et elle a récupéré ce qu’elle avait payé en trop.',
+      text: 'Je le vois souvent : des personnes qui vivent depuis des années dans le même logement, à jour de chaque loyer, reçoivent un message de l’agence et commencent à chercher ailleurs sans savoir que la loi peut être de leur côté. Récemment, en examinant l’un de ces cas, j’ai trouvé des hausses de loyer au-delà de la limite légale et des contrats mal rédigés qui, sans que personne ne s’en rende compte, annulaient l’accord initial. Résultat : la locataire avait droit à plus de temps dans le logement qu’on ne le lui avait dit. Elle est restée, et elle a récupéré ce qu’elle avait payé en trop.',
     },
     {
       type: 'p',
       text: 'C’est pourquoi, avant de décider quoi que ce soit, il vaut la peine d’examiner le contrat dans l’ordre. Un courrier bien argumenté, qui cite les articles applicables et pointe les clauses concrètes, amène souvent l’autre partie à négocier sans passer par un procès. Et si l’affaire arrive devant le tribunal, je travaille avec une avocate spécialisée en droit immobilier en qui j’ai toute confiance.',
     },
 
-    { type: 'h2', text: 'Comment nous examinons un bail, étape par étape' },
+    { type: 'h2', text: 'Comment j’examine un bail, étape par étape' },
     {
       type: 'p',
-      text: 'Quand quelqu’un vient nous voir parce que le propriétaire ne veut pas renouveler, nous ne commençons pas par le dernier message. Nous commençons par le début.',
+      text: 'Quand quelqu’un vient me voir parce que le propriétaire ne veut pas renouveler, je ne commence pas par le dernier message. Je commence par le début.',
     },
     {
       type: 'ul',
@@ -149,7 +149,7 @@ export const fr: BlogPostContent = {
     { type: 'h2', text: 'Clauses abusives dans un bail espagnol : ce que vous avez signé et qui ne vaut rien' },
     {
       type: 'p',
-      text: 'Signer une clause ne la rend pas valable. Si elle vous place dans une situation moins favorable que la loi, elle est réputée non écrite. Voici celles que nous voyons le plus :',
+      text: 'Signer une clause ne la rend pas valable. Si elle vous place dans une situation moins favorable que la loi, elle est réputée non écrite. Voici celles que je vois le plus :',
     },
     {
       type: 'ul',

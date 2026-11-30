@@ -9,7 +9,7 @@ export const es: BlogPostContent = {
   metaDescription:
     '¿El propietario no quiere renovar tu contrato de alquiler? Qué revisar antes de irte: duración, aviso, prórrogas de 2026, subidas y cláusulas.',
   excerpt:
-    'Que el propietario no renueve no siempre significa que tengas que irte. Cómo revisamos un contrato de alquiler, paso a paso, y qué dice la ley en 2026.',
+    'Que el propietario no renueve no siempre significa que tengas que irte. Cómo reviso un contrato de alquiler, paso a paso, y qué dice la ley en 2026.',
   authorRole: 'API diplomada y Perito Judicial Inmobiliario',
   readingTime: '10 min de lectura',
   updatedLabel: 'Actualizado en noviembre de 2026',
@@ -27,10 +27,10 @@ export const es: BlogPostContent = {
       text: 'Por eso, antes de decidir nada, conviene revisar el contrato en orden. Un escrito bien fundamentado, que cita los artículos que corresponden y señala las cláusulas concretas, muchas veces lleva a la otra parte a negociar sin necesidad de un juicio. Y si el caso llega a los tribunales, trabajo con una abogada especialista en derecho inmobiliario de mi confianza.',
     },
 
-    { type: 'h2', text: 'Cómo revisamos un contrato de alquiler, paso a paso' },
+    { type: 'h2', text: 'Cómo reviso un contrato de alquiler, paso a paso' },
     {
       type: 'p',
-      text: 'Cuando alguien llega diciendo que el propietario no quiere renovar, no empezamos por el último mensaje. Empezamos por el principio.',
+      text: 'Cuando alguien llega diciendo que el propietario no quiere renovar, no empiezo por el último mensaje. Empiezo por el principio.',
     },
     {
       type: 'ul',
@@ -149,7 +149,7 @@ export const es: BlogPostContent = {
     { type: 'h2', text: 'Cláusulas abusivas en el alquiler: lo que firmaste y no vale' },
     {
       type: 'p',
-      text: 'Firmar una cláusula no la hace válida. Si empeora lo que la ley te reconoce como inquilino, se tiene por no puesta. Estas son las que más vemos:',
+      text: 'Firmar una cláusula no la hace válida. Si empeora lo que la ley te reconoce como inquilino, se tiene por no puesta. Estas son las que más veo:',
     },
     {
       type: 'ul',

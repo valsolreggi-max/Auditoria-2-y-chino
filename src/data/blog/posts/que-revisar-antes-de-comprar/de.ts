@@ -153,7 +153,7 @@ export const de: BlogPostContent = {
       type: 'ul',
       items: [
         '*Was das Gesetz sagt:* Das spanische Hypothekengesetz erlaubt es, kleine Flächenabweichungen ohne vollständiges Verfahren zu berichtigen (Art. 201.3). Größere erfordern ein längeres Verfahren ([Hypothekengesetz, BOE](https://www.boe.es/buscar/act.php?id=BOE-A-1946-2453)). Ob eine Abweichung als klein gilt, beurteilen Notar und Grundbuchamt im Einzelfall.',
-        '*Was wir in der Praxis sehen:* Braucht der Käufer eine Hypothek, vergleicht der Gutachter der Bank Bewohnbarkeitsbescheinigung, Kataster und Grundbuchauszug und vermerkt jede Abweichung. Eine kleine Differenz, etwa ein verglaster Balkon, geht meist durch. Eine große erfordert eine Vermessung durch einen Fachmann. Das eigentliche Problem sind nicht angemeldete Bauten: ein Anbau oder ein Keller, der nie eingetragen wurde.',
+        '*Was ich in der Praxis sehe:* Braucht der Käufer eine Hypothek, vergleicht der Gutachter der Bank Bewohnbarkeitsbescheinigung, Kataster und Grundbuchauszug und vermerkt jede Abweichung. Eine kleine Differenz, etwa ein verglaster Balkon, geht meist durch. Eine große erfordert eine Vermessung durch einen Fachmann. Das eigentliche Problem sind nicht angemeldete Bauten: ein Anbau oder ein Keller, der nie eingetragen wurde.',
       ],
     },
     {

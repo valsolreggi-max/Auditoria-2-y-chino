@@ -38,7 +38,7 @@ export const en: BlogPostContent = {
     },
     {
       type: 'p',
-      text: 'We will not go into detail here, but it is very easy to look up: you will find it on the [Cadastre’s online office](https://www1.sedecatastro.gob.es/Accesos/SECAccvr.aspx) (*Sede Electrónica del Catastro*), under *Valor de referencia*. Have the home’s cadastral reference (its code in the Cadastre) and your Spanish digital ID ready.',
+      text: 'I will not go into detail here, but it is very easy to look up: you will find it on the [Cadastre’s online office](https://www1.sedecatastro.gob.es/Accesos/SECAccvr.aspx) (*Sede Electrónica del Catastro*), under *Valor de referencia*. Have the home’s cadastral reference (its code in the Cadastre) and your Spanish digital ID ready.',
     },
 
     { type: 'h2', text: 'What do you need to qualify for the 5% rate?' },

@@ -153,7 +153,7 @@ export const en: BlogPostContent = {
       type: 'ul',
       items: [
         '*What the law says:* the Spanish Mortgage Act allows small discrepancies in floor area to be corrected without a full procedure (art. 201.3). Larger ones require a longer process ([Mortgage Act, BOE](https://www.boe.es/buscar/act.php?id=BOE-A-1946-2453)). Whether a discrepancy counts as small is assessed by the notary and the registrar case by case.',
-        '*What we see in practice:* if the buyer needs a mortgage, the bank’s valuer compares the habitability certificate, the Cadastre and the land registry extract, and flags any mismatch. A small difference, such as an enclosed balcony, usually goes through. A large one means calling in a surveyor to measure. The real problem is anything built without being declared: an extension or a basement that was never registered.',
+        '*What I see in practice:* if the buyer needs a mortgage, the bank’s valuer compares the habitability certificate, the Cadastre and the land registry extract, and flags any mismatch. A small difference, such as an enclosed balcony, usually goes through. A large one means calling in a surveyor to measure. The real problem is anything built without being declared: an extension or a basement that was never registered.',
       ],
     },
     {

@@ -119,7 +119,7 @@ export const FAQ_I18N: Record<Language, FAQPageContent> = {
               },
               {
                 bold: 'Firma Digital Avanzada:',
-                text: 'Coordino las reuniones por videoconferencia, la entrega de llaves y la firma del contrato mediante herramientas de firma digital avanzada con plena validez y seguridad jurídica (Reglamento EIDAS), sin necesidad de desplazamientos ni trámites presenciales.',
+                text: 'Coordino las reuniones por videoconferencia, la entrega de llaves y la firma del contrato mediante herramientas de firma digital avanzada con plena validez legal (Reglamento eIDAS), sin necesidad de desplazamientos ni trámites presenciales.',
               },
               {
                 bold: 'Administración Total:',
@@ -153,7 +153,7 @@ export const FAQ_I18N: Record<Language, FAQPageContent> = {
       },
       {
         blockNumber: 'BLOQUE 3',
-        blockTitle: 'Bloque 3: Servicio al Comprador, Reubicación (Relocation) y Seguridad Jurídica',
+        blockTitle: 'Bloque 3: Servicio al Comprador, Reubicación (Relocation) y Aspectos Legales',
         buttonLabel: '3. Comprador, Relocation y Legal',
         items: [
           {
@@ -283,7 +283,7 @@ export const FAQ_I18N: Record<Language, FAQPageContent> = {
               },
               {
                 bold: 'Advanced electronic signature:',
-                text: 'I arrange video-call meetings, the key handover and the signing of the contract using advanced electronic signature tools with full legal validity and security (EU eIDAS Regulation), with no need to travel or attend in person.',
+                text: 'I arrange video-call meetings, the key handover and the signing of the contract using advanced electronic signature tools with full legal validity (EU eIDAS Regulation), with no need to travel or attend in person.',
               },
               {
                 bold: 'Full administration:',
@@ -317,7 +317,7 @@ export const FAQ_I18N: Record<Language, FAQPageContent> = {
       },
       {
         blockNumber: 'PART 3',
-        blockTitle: 'Part 3: Buyer Services, Relocation and Legal Certainty',
+        blockTitle: 'Part 3: Buyer Services, Relocation and Legal Matters',
         buttonLabel: '3. Buyers, Relocation & Legal',
         items: [
           {
@@ -447,7 +447,7 @@ export const FAQ_I18N: Record<Language, FAQPageContent> = {
               },
               {
                 bold: 'Fortgeschrittene elektronische Signatur:',
-                text: 'Ich organisiere Videokonferenzen, die Schlüsselübergabe und die Vertragsunterzeichnung mit fortgeschrittener elektronischer Signatur mit voller Rechtsgültigkeit und Sicherheit (EU-Verordnung eIDAS), ohne Anreise und ohne persönliche Termine.',
+                text: 'Ich organisiere Videokonferenzen, die Schlüsselübergabe und die Vertragsunterzeichnung mit fortgeschrittener elektronischer Signatur mit voller Rechtsgültigkeit (EU-Verordnung eIDAS), ohne Anreise und ohne persönliche Termine.',
               },
               {
                 bold: 'Komplette Verwaltung:',
@@ -481,7 +481,7 @@ export const FAQ_I18N: Record<Language, FAQPageContent> = {
       },
       {
         blockNumber: 'TEIL 3',
-        blockTitle: 'Teil 3: Service für Käufer, Relocation und Rechtssicherheit',
+        blockTitle: 'Teil 3: Service für Käufer, Relocation und rechtliche Fragen',
         buttonLabel: '3. Käufer, Relocation & Recht',
         items: [
           {
@@ -611,7 +611,7 @@ export const FAQ_I18N: Record<Language, FAQPageContent> = {
               },
               {
                 bold: 'Signature électronique avancée :',
-                text: 'J’organise les rendez-vous en visioconférence, la remise des clés et la signature du contrat au moyen d’outils de signature électronique avancée ayant pleine valeur et sécurité juridiques (règlement européen eIDAS), sans déplacement ni démarche en personne.',
+                text: 'J’organise les rendez-vous en visioconférence, la remise des clés et la signature du contrat au moyen d’outils de signature électronique avancée ayant pleine valeur juridique (règlement européen eIDAS), sans déplacement ni démarche en personne.',
               },
               {
                 bold: 'Administration complète :',
@@ -645,7 +645,7 @@ export const FAQ_I18N: Record<Language, FAQPageContent> = {
       },
       {
         blockNumber: 'PARTIE 3',
-        blockTitle: 'Partie 3 : Service aux acheteurs, relocation et sécurité juridique',
+        blockTitle: 'Partie 3 : Service aux acheteurs, relocation et aspects juridiques',
         buttonLabel: '3. Acheteurs, relocation et juridique',
         items: [
           {
@@ -702,7 +702,7 @@ export const FAQ_I18N: Record<Language, FAQPageContent> = {
   },
   zh: {
     headerEyebrow: '常见问题 · GOLDEN COAST',
-    headerTitle: '每个疑问，都有清晰的答案。',
+    headerTitle: '每个疑问，都有清晰的答案和严谨的法律依据。',
     headerSubtitle: '透明的信息是安心的基础。我在这里解答关于房产管理、买卖和出租最常见的问题。',
     expandAll: '全部展开',
     collapseAll: '全部收起',
@@ -775,7 +775,7 @@ export const FAQ_I18N: Record<Language, FAQPageContent> = {
               },
               {
                 bold: '高级电子签名：',
-                text: '我通过视频会议安排沟通，负责钥匙交接，并使用具有完全法律效力和安全保障的高级电子签名工具签署合同（符合欧盟 eIDAS 条例），您无需出行，也无需到场办理。',
+                text: '我通过视频会议安排沟通，负责钥匙交接，并使用具有完全法律效力的高级电子签名工具签署合同（符合欧盟 eIDAS 条例），您无需出行，也无需到场办理。',
               },
               {
                 bold: '全面管理：',

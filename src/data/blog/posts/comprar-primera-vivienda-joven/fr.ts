@@ -38,7 +38,7 @@ export const fr: BlogPostContent = {
     },
     {
       type: 'p',
-      text: 'Nous n’entrons pas ici dans le détail, mais elle se consulte très facilement : elle figure sur le [site officiel du Cadastre](https://www1.sedecatastro.gob.es/Accesos/SECAccvr.aspx) (*Sede Electrónica del Catastro*), à la rubrique *Valor de referencia*. Ayez sous la main la référence cadastrale du logement (son code au Cadastre) et votre identifiant numérique espagnol.',
+      text: 'Je n’entre pas ici dans le détail, mais elle se consulte très facilement : elle figure sur le [site officiel du Cadastre](https://www1.sedecatastro.gob.es/Accesos/SECAccvr.aspx) (*Sede Electrónica del Catastro*), à la rubrique *Valor de referencia*. Ayez sous la main la référence cadastrale du logement (son code au Cadastre) et votre identifiant numérique espagnol.',
     },
 
     { type: 'h2', text: 'Quelles conditions remplir pour payer 5 % ?' },

@@ -38,7 +38,7 @@ export const es: BlogPostContent = {
     },
     {
       type: 'p',
-      text: 'En este artículo no entramos en el detalle, pero es muy fácil de consultar: está en la [Sede Electrónica del Catastro](https://www1.sedecatastro.gob.es/Accesos/SECAccvr.aspx), en el apartado *Valor de referencia*. Ten a mano la referencia catastral de la casa (su código en el Catastro) y tu identificación digital.',
+      text: 'En este artículo no entro en el detalle, pero es muy fácil de consultar: está en la [Sede Electrónica del Catastro](https://www1.sedecatastro.gob.es/Accesos/SECAccvr.aspx), en el apartado *Valor de referencia*. Ten a mano la referencia catastral de la casa (su código en el Catastro) y tu identificación digital.',
     },
 
     { type: 'h2', text: '¿Qué requisitos tienes que cumplir para pagar el 5%?' },

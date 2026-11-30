@@ -9,7 +9,7 @@ export const de: BlogPostContent = {
   metaDescription:
     'Ihr Vermieter in Spanien will den Mietvertrag nicht verlängern? Was Sie vor dem Auszug prüfen sollten: Laufzeit, Kündigungsfrist, Verlängerungen 2026, Mieterhöhungen.',
   excerpt:
-    'Wenn der Vermieter nicht verlängert, müssen Sie nicht immer ausziehen. Wie wir einen Mietvertrag in Spanien Schritt für Schritt prüfen und was das Gesetz 2026 sagt.',
+    'Wenn der Vermieter nicht verlängert, müssen Sie nicht immer ausziehen. Wie ich einen Mietvertrag in Spanien Schritt für Schritt prüfe und was das Gesetz 2026 sagt.',
   authorRole: 'Diplomierte Maklerin (API), spanische Qualifikation „Perito Judicial Inmobiliario“',
   readingTime: '10 Min. Lesezeit',
   updatedLabel: 'Aktualisiert im November 2026',
@@ -20,17 +20,17 @@ export const de: BlogPostContent = {
     },
     {
       type: 'p',
-      text: 'Ich erlebe es häufig: Menschen, die seit Jahren in derselben Wohnung leben, jede Miete pünktlich zahlen, eine Nachricht der Immobilienagentur bekommen und eine neue Wohnung suchen, ohne zu wissen, dass das Gesetz auf ihrer Seite stehen kann. Vor Kurzem fanden wir bei der Prüfung eines solchen Falls Mieterhöhungen über der gesetzlichen Grenze und schlecht formulierte Verträge, die – ohne dass es jemand bemerkt hatte – die ursprüngliche Vereinbarung aufgehoben hatten. Das Ergebnis: Der Mieterin stand mehr Zeit in der Wohnung zu, als man ihr gesagt hatte. Sie blieb und bekam zurück, was sie zu viel bezahlt hatte.',
+      text: 'Ich erlebe es häufig: Menschen, die seit Jahren in derselben Wohnung leben, jede Miete pünktlich zahlen, eine Nachricht der Immobilienagentur bekommen und eine neue Wohnung suchen, ohne zu wissen, dass das Gesetz auf ihrer Seite stehen kann. Vor Kurzem fand ich bei der Prüfung eines solchen Falls Mieterhöhungen über der gesetzlichen Grenze und schlecht formulierte Verträge, die – ohne dass es jemand bemerkt hatte – die ursprüngliche Vereinbarung aufgehoben hatten. Das Ergebnis: Der Mieterin stand mehr Zeit in der Wohnung zu, als man ihr gesagt hatte. Sie blieb und bekam zurück, was sie zu viel bezahlt hatte.',
     },
     {
       type: 'p',
       text: 'Deshalb lohnt es sich, den Vertrag der Reihe nach zu prüfen, bevor Sie etwas entscheiden. Ein gut begründetes Schreiben, das die passenden Artikel nennt und auf die konkreten Klauseln hinweist, bringt die Gegenseite oft an den Verhandlungstisch, ohne dass es zu einem Prozess kommt. Und wenn ein Fall doch vor Gericht geht, arbeite ich mit einer auf Immobilienrecht spezialisierten Anwältin meines Vertrauens zusammen.',
     },
 
-    { type: 'h2', text: 'Wie wir einen Mietvertrag prüfen, Schritt für Schritt' },
+    { type: 'h2', text: 'Wie ich einen Mietvertrag prüfe, Schritt für Schritt' },
     {
       type: 'p',
-      text: 'Wenn jemand zu uns kommt, weil der Vermieter nicht verlängern will, fangen wir nicht mit der letzten Nachricht an. Wir fangen am Anfang an.',
+      text: 'Wenn jemand zu mir kommt, weil der Vermieter nicht verlängern will, fange ich nicht mit der letzten Nachricht an. Ich fange am Anfang an.',
     },
     {
       type: 'ul',
@@ -149,7 +149,7 @@ export const de: BlogPostContent = {
     { type: 'h2', text: 'Missbräuchliche Klauseln im Mietvertrag: was Sie unterschrieben haben und nicht gilt' },
     {
       type: 'p',
-      text: 'Eine Klausel wird nicht dadurch gültig, dass Sie sie unterschrieben haben. Stellt sie Sie schlechter, als das Gesetz es vorsieht, gilt sie als nicht vereinbart. Diese sehen wir am häufigsten:',
+      text: 'Eine Klausel wird nicht dadurch gültig, dass Sie sie unterschrieben haben. Stellt sie Sie schlechter, als das Gesetz es vorsieht, gilt sie als nicht vereinbart. Diese sehe ich am häufigsten:',
     },
     {
       type: 'ul',

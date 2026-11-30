@@ -11,7 +11,13 @@ export const EditorialHeroSection: React.FC<EditorialHeroSectionProps> = ({
   onOpenConsultation,
 }) => {
   const { messages, currentLanguage } = useLanguage();
-  const zh = currentLanguage === 'zh';
+  const photoText = {
+    es: { alt: 'Arquitectura y estilo de vida en la Costa Dorada y el Garraf', left: 'Arquitectura & Estilo de Vida', right: 'Costa Dorada & Garraf' },
+    en: { alt: 'Architecture and lifestyle on the Costa Dorada and Garraf', left: 'Architecture & Lifestyle', right: 'Costa Dorada & Garraf' },
+    de: { alt: 'Architektur und Lebensart an der Costa Dorada und im Garraf', left: 'Architektur & Lebensart', right: 'Costa Dorada & Garraf' },
+    fr: { alt: 'Architecture et art de vivre sur la Costa Dorada et le Garraf', left: 'Architecture & Art de vivre', right: 'Costa Dorada & Garraf' },
+    zh: { alt: '黄金海岸与加拉夫的建筑与生活方式', left: '建筑与生活方式', right: '黄金海岸与加拉夫' },
+  }[currentLanguage];
   const { hero } = messages;
 
   return (
@@ -92,14 +98,14 @@ export const EditorialHeroSection: React.FC<EditorialHeroSectionProps> = ({
             <div className="relative border border-[#E8E2D5] p-2.5 sm:p-3.5 bg-[#FBF9F3] shadow-xs flex-1 flex flex-col">
               <img
                 src={BRAND_IMAGES.arquitecturaCasa}
-                alt={zh ? '黄金海岸与加拉夫的建筑与生活方式' : 'Arquitectura y estilo de vida en la Costa Dorada y el Garraf'}
+                alt={photoText.alt}
                 className="w-full h-full min-h-[380px] sm:min-h-[460px] lg:min-h-[500px] object-cover object-center"
                 loading="eager"
                 referrerPolicy="no-referrer"
               />
               <div className="mt-2.5 text-[11px] font-sans text-[#5C574E] tracking-wider uppercase flex justify-between">
-                <span>{zh ? '建筑与生活方式' : 'Arquitectura & Estilo de Vida'}</span>
-                <span>{zh ? '黄金海岸与加拉夫' : 'Costa Dorada & Garraf'}</span>
+                <span>{photoText.left}</span>
+                <span>{photoText.right}</span>
               </div>
             </div>
           </div>

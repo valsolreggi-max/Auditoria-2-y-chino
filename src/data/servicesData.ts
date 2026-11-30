@@ -68,7 +68,7 @@ export const SERVICES_I18N: Record<Language, ServicesPageContent> = {
           {
             step: '01',
             title: 'Analizo tu propiedad',
-            desc: 'Valoro la vivienda y definimos el nivel de gestión que mejor se adapta a tus necesidades.',
+            desc: 'Valoro la vivienda y defino contigo el nivel de gestión que mejor se adapta a tus necesidades.',
           },
           {
             step: '02',
@@ -101,7 +101,7 @@ export const SERVICES_I18N: Record<Language, ServicesPageContent> = {
           {
             step: '01',
             title: 'Analizo tu caso',
-            desc: 'Valoro las características del alquiler y definimos la modalidad que mejor se adapta a tus necesidades.',
+            desc: 'Valoro las características del alquiler y defino contigo la modalidad que mejor se adapta a tus necesidades.',
           },
           {
             step: '02',
@@ -134,7 +134,7 @@ export const SERVICES_I18N: Record<Language, ServicesPageContent> = {
           {
             step: '01',
             title: 'Analizo tu vivienda',
-            desc: 'Valoro la propiedad, el precio del alquiler conforme a la normativa vigente y definimos la estrategia más adecuada para encontrar al inquilino que mejor encaje con tu vivienda.',
+            desc: 'Valoro la propiedad, el precio del alquiler conforme a la normativa vigente y defino contigo la estrategia más adecuada para encontrar al inquilino que mejor encaje con tu vivienda.',
           },
           {
             step: '02',
@@ -704,7 +704,7 @@ export const SERVICES_I18N: Record<Language, ServicesPageContent> = {
           {
             step: '01',
             title: 'Analyse de votre bien',
-            desc: 'J’évalue le logement et nous définissons la formule de gestion qui répond le mieux à vos attentes.',
+            desc: 'J’évalue le logement et je définis avec vous la formule de gestion qui répond le mieux à vos attentes.',
           },
           {
             step: '02',

@@ -153,7 +153,7 @@ export const es: BlogPostContent = {
       type: 'ul',
       items: [
         '*Lo que dice la ley:* la Ley Hipotecaria permite corregir diferencias de superficie pequeñas sin un expediente completo (art. 201.3). Las grandes exigen un procedimiento más largo ([Ley Hipotecaria, BOE](https://www.boe.es/buscar/act.php?id=BOE-A-1946-2453)). Si una diferencia es pequeña o no, lo valoran el notario y el registrador en cada caso.',
-        '*Lo que vemos en la práctica:* si el comprador pide hipoteca, el tasador del banco compara cédula, Catastro y nota simple, y avisa si no cuadran. Una diferencia pequeña, como un balcón cerrado, suele pasar. Una grande obliga a llamar a un técnico para medir. El problema serio es lo construido sin declarar: una ampliación o un sótano que nunca se inscribió.',
+        '*Lo que veo en la práctica:* si el comprador pide hipoteca, el tasador del banco compara cédula, Catastro y nota simple, y avisa si no cuadran. Una diferencia pequeña, como un balcón cerrado, suele pasar. Una grande obliga a llamar a un técnico para medir. El problema serio es lo construido sin declarar: una ampliación o un sótano que nunca se inscribió.',
       ],
     },
     {
