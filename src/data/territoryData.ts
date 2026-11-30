@@ -568,7 +568,7 @@ export const TERRITORY_I18N: Record<Language, TerritoryPageContent> = {
     territorySummaryTitle: '六个小镇，六种不同的地中海生活方式。',
     territorySummaryParagraphs: [
       '从锡切斯的国际化气质，到维拉诺瓦城市与渔港兼具的面貌，再到库贝列斯和库尼特宁静的住宅氛围，这片区域一点点地变化。',
-      '再往南，到了塞古尔德卡拉费尔和卡拉费尔，地中海变得更加活跃，航海、美食和休闲的气息更加浓厚。',
+      '再往南，到了塞古尔和卡拉费尔，地中海变得更加活跃，航海、美食和休闲的气息更加浓厚。',
       '没有哪个小镇比另一个更好。',
       '只有更适合每个人的那个小镇。',
       '理解这种差别，是我工作中非常重要的一部分。',
@@ -603,7 +603,7 @@ export const TERRITORY_I18N: Record<Language, TerritoryPageContent> = {
         imageAlt: '维拉诺瓦一条种满植物、停着自行车的步行街',
         imageCaption: '维拉诺瓦 · 步行街与本地生活氛围',
         paragraphs: [
-          '维拉诺瓦有着不同的规模。',
+          '维拉诺瓦的城市格局则完全不同。',
           '它是一座真正的地中海小城，商业、学校、医疗、文化一应俱全，全年 365 天都充满活力，同时与它的渔港和游艇港保持着紧密的联系。',
           '宽阔的细沙海滩和知名的美食，是它身份中不可或缺的部分。',
           '在这里，不必依赖大城市就能过上完整而独立的日常生活：剧院、航海俱乐部以及非常丰富的社团生活。',
@@ -644,14 +644,14 @@ export const TERRITORY_I18N: Record<Language, TerritoryPageContent> = {
       },
       {
         id: 'segur-de-calafell',
-        name: 'SEGUR DE CALAFELL · 塞古尔德卡拉费尔',
+        name: 'SEGUR DE CALAFELL · 塞古尔',
         headline: '大海、港口与活跃的地中海生活',
         previewTag: '航海与活力',
         image: BRAND_IMAGES.segurDeCalafell,
-        imageAlt: '塞古尔德卡拉费尔金色沙滩上的传统渔船',
-        imageCaption: '塞古尔德卡拉费尔 · 游艇港与渔港传统',
+        imageAlt: '塞古尔金色沙滩上的传统渔船',
+        imageCaption: '塞古尔 · 游艇港与渔港传统',
         paragraphs: [
-          '塞古尔德卡拉费尔充满活力，洋溢着对大海的热爱。',
+          '塞古尔充满活力，洋溢着对大海的热爱。',
           '现代化的游艇港是社交生活的中心，码头上有餐厅，还有水上运动和人来人往的海滨步道。',
           '这里将绵长的金色海滩与热闹而亲切的氛围结合在一起，全年都适合享受美食和航海活动。',
         ],

@@ -197,6 +197,10 @@ export const de: BlogPostContent = {
       type: 'p',
       text: 'Gut zu kaufen bedeutet nicht, das perfekte Haus zu finden. Es bedeutet, genau zu wissen, was Sie kaufen, was Sie reparieren müssen und was es wirklich wert ist – bevor Sie irgendetwas unterschreiben. Frische Farbe, Zeitdruck und ein verlockender Preis sind genau das, was diese Schritte überspringen lässt.',
     },
+    {
+      type: 'p',
+      text: '**Sie sind jung und kaufen Ihre erste Wohnung?** Lesen Sie [Die erste eigene Wohnung in Katalonien als junger Mensch kaufen](https://www.goldencoastpropertyadvisory.com/de/blog/erste-immobilie-katalonien-junge-kaeufer).',
+    },
   ],
   summaryTitle: 'Kurz zusammengefasst: vor der Anzahlung',
   summary: [

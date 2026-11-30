@@ -2,6 +2,13 @@ import type { Language } from '../../i18n/types';
 import type { BlogPost } from './types';
 import photoInquilinaBalcon from '../../assets/images/inquilina_balcon_notificacion.webp';
 import photoCasaInteriorCocina from '../../assets/images/casa_interior_cocina_1786745865467.webp';
+import photoParejaJoven from '../../assets/images/pareja_joven_primera_vivienda.webp';
+
+import { es as post3Es } from './posts/comprar-primera-vivienda-joven/es';
+import { en as post3En } from './posts/comprar-primera-vivienda-joven/en';
+import { de as post3De } from './posts/comprar-primera-vivienda-joven/de';
+import { fr as post3Fr } from './posts/comprar-primera-vivienda-joven/fr';
+import { zh as post3Zh } from './posts/comprar-primera-vivienda-joven/zh';
 
 import { es as post2Es } from './posts/propietario-no-quiere-renovar-alquiler/es';
 import { en as post2En } from './posts/propietario-no-quiere-renovar-alquiler/en';
@@ -24,6 +31,20 @@ export type { BlogPost, BlogPostContent, BlogBlock, BlogSource } from './types';
  */
 export const BLOG_POSTS: BlogPost[] = [
   {
+    id: 'comprar-primera-vivienda-joven',
+    datePublished: '2026-11-30',
+    dateModified: '2026-11-30',
+    image: photoParejaJoven,
+    imageAlt: {
+      es: 'Pareja joven mirando con dudas un portátil y papeles en la mesa de casa',
+      en: 'Young couple looking thoughtfully at a laptop and paperwork at their kitchen table',
+      de: 'Junges Paar blickt nachdenklich auf Laptop und Unterlagen am Küchentisch',
+      fr: 'Jeune couple pensif devant un ordinateur portable et des documents à la table de la cuisine',
+      zh: '一对年轻情侣在餐桌前对着笔记本电脑和文件认真思考',
+    },
+    content: { es: post3Es, en: post3En, de: post3De, fr: post3Fr, zh: post3Zh },
+  },
+  {
     id: 'propietario-no-quiere-renovar-alquiler',
     datePublished: '2026-11-27',
     dateModified: '2026-11-28',
@@ -40,7 +61,7 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     id: 'que-revisar-antes-de-comprar',
     datePublished: '2026-11-23',
-    dateModified: '2026-11-23',
+    dateModified: '2026-11-30',
     image: photoCasaInteriorCocina,
     imageAlt: {
       es: 'Interior de una casa reformada con cocina abierta en la Costa Dorada',

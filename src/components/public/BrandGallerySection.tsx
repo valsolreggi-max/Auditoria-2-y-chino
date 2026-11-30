@@ -69,6 +69,21 @@ export const BrandGallerySection: React.FC = () => {
       viewPhoto: 'Voir photo',
       close: 'Fermer',
     },
+    zh: {
+      eyebrow: '图库 · 建筑与地中海',
+      title: 'Golden Coast 的视觉印象。',
+      subtitle: '加拉夫与黄金海岸的氛围、自然光线与建筑。',
+      categories: [
+        { id: 'all', label: '全部照片' },
+        { id: 'interior', label: '室内与建筑' },
+        { id: 'coast', label: '大海与海岸' },
+        { id: 'lifestyle', label: '生活方式' },
+        { id: 'territory', label: '区域' },
+      ],
+      zoom: '放大',
+      viewPhoto: '查看照片',
+      close: '关闭',
+    },
   }[currentLanguage] || {
     eyebrow: 'GALERÍA · ARQUITECTURA & MEDITERRÁNEO',
     title: 'La mirada visual de Golden Coast.',
@@ -84,6 +99,22 @@ export const BrandGallerySection: React.FC = () => {
     viewPhoto: 'Ver foto',
     close: 'Cerrar',
   };
+
+  // Títulos de las fotos en chino (los demás idiomas usan el título original)
+  const zhTitles: Record<string, string> = {
+    'photo-1': '加拉夫的建筑与光线',
+    'photo-2': '地中海生活方式',
+    'photo-3': '面朝地中海的生活',
+    'photo-4': '锡切斯 · 海滨步道与文化',
+    'photo-5': '维拉诺瓦 · 充满生活气息的街道',
+    'photo-6': '库贝列斯 · 海滩与自然',
+    'photo-7': '库尼特 · 海边的宁静',
+    'photo-8': '塞古尔 · 渔港传统',
+    'photo-9': '卡拉费尔 · 海滨步道',
+  };
+  const photoTitle = (p: BrandPhoto) => (currentLanguage === 'zh' ? zhTitles[p.id] ?? p.title : p.title);
+  const categoryLabel = (id: string) =>
+    currentLanguage === 'zh' ? labels.categories.find((cat) => cat.id === id)?.label ?? id : id;
 
   const filteredPhotos = selectedCategory === 'all'
     ? GALLERY_PHOTOS
@@ -154,7 +185,7 @@ export const BrandGallerySection: React.FC = () => {
               <div className="relative h-64 sm:h-72 overflow-hidden bg-[#EAE4D7]">
                 <img
                   src={photo.url}
-                  alt={photo.title}
+                  alt={photoTitle(photo)}
                   className="w-full h-full object-cover group-hover:scale-102 transition-transform duration-700 ease-out"
                   loading="lazy"
                   referrerPolicy="no-referrer"
@@ -168,7 +199,7 @@ export const BrandGallerySection: React.FC = () => {
               </div>
 
               <div className="pt-3 pb-1 flex items-baseline justify-between text-xs font-sans">
-                <span className="font-serif text-sm text-[#24211D] font-medium">{photo.title}</span>
+                <span className="font-serif text-sm text-[#24211D] font-medium">{photoTitle(photo)}</span>
                 <span className="text-[#D4AF37] text-[11px] uppercase tracking-wider">{labels.viewPhoto}</span>
               </div>
             </div>
@@ -195,7 +226,7 @@ export const BrandGallerySection: React.FC = () => {
             <div className="relative max-h-[75vh] overflow-hidden bg-[#24211D] flex items-center justify-center">
               <img
                 src={activePhoto.url}
-                alt={activePhoto.title}
+                alt={photoTitle(activePhoto)}
                 className="w-full h-full object-contain max-h-[75vh]"
               />
               
@@ -223,8 +254,8 @@ export const BrandGallerySection: React.FC = () => {
 
             {/* Modal Caption */}
             <div className="p-4 bg-[#F5F2EA] border-t border-[#E8E2D5] flex items-center justify-between text-xs font-sans">
-              <span className="font-serif text-base text-[#24211D]">{activePhoto.title}</span>
-              <span className="text-[#5C574E] uppercase tracking-wider">{activePhoto.category}</span>
+              <span className="font-serif text-base text-[#24211D]">{photoTitle(activePhoto)}</span>
+              <span className="text-[#5C574E] uppercase tracking-wider">{categoryLabel(activePhoto.category)}</span>
             </div>
 
           </div>

@@ -193,7 +193,7 @@ export const EditorialFooter: React.FC<EditorialFooterProps> = () => {
             type="button"
             onClick={scrollToTop}
             className="inline-flex items-center gap-2 text-xs text-[#F5F2EA]/80 hover:text-[#D4AF37] transition-colors cursor-pointer shrink-0"
-            aria-label="Volver arriba"
+            aria-label={currentLanguage === 'zh' ? '返回顶部' : 'Volver arriba'}
           >
             <span>{footer.backToTop}</span>
             <ArrowUp className="w-3.5 h-3.5" />

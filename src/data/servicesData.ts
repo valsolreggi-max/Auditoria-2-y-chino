@@ -911,7 +911,7 @@ export const SERVICES_I18N: Record<Language, ServicesPageContent> = {
         title: '度假出租',
         headline: '把度假出租交给可靠的人管理，让您安心。',
         intro:
-          '每位业主的需求都不同。因此，我会根据每套房子调整服务，在锡切斯（Sitges）、维拉诺瓦（Vilanova i la Geltrú）、库贝列斯（Cubelles）、库尼特（Cunit）、塞古尔德卡拉费尔（Segur de Calafell）和卡拉费尔（Calafell），提供从单项服务到度假出租全面管理的各种选择。',
+          '每位业主的需求都不同。因此，我会根据每套房子调整服务，在锡切斯（Sitges）、维拉诺瓦（Vilanova i la Geltrú）、库贝列斯（Cubelles）、库尼特（Cunit）、塞古尔（Segur de Calafell）和卡拉费尔（Calafell），提供从单项服务到度假出租全面管理的各种选择。',
         steps: [
           {
             step: '01',
@@ -1020,7 +1020,7 @@ export const SERVICES_I18N: Record<Language, ServicesPageContent> = {
           {
             step: '02',
             title: '准备您的房子',
-            desc: '我会规划房屋的展示，安排专业摄影，并在有价值时进行家居软装（home staging）。',
+            desc: '我会规划房屋的展示，安排专业摄影，并在有助于提升房屋价值时进行家居软装（home staging）。',
           },
           {
             step: '03',
@@ -1092,7 +1092,7 @@ export const SERVICES_I18N: Record<Language, ServicesPageContent> = {
           {
             step: '03',
             title: '协调整个流程',
-            desc: '我会陪您办理法律手续、外国人身份号码（NIE）、银行开户、看房以及公证事务。',
+            desc: '我会陪您办理各项行政手续、外国人身份号码（NIE）、银行开户、看房以及公证事务。',
           },
           {
             step: '04',

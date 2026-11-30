@@ -197,6 +197,10 @@ export const es: BlogPostContent = {
       type: 'p',
       text: 'Comprar bien no es encontrar la casa perfecta. Es saber exactamente qué compras, qué tendrás que arreglar y cuánto vale de verdad, antes de firmar nada. La pintura nueva, las prisas y un precio atractivo son justo lo que hace que se salten estos pasos.',
     },
+    {
+      type: 'p',
+      text: '**¿Eres joven y vas a comprar tu primera vivienda?** Lee [Comprar tu primera vivienda en Cataluña siendo joven](https://www.goldencoastpropertyadvisory.com/blog/comprar-primera-vivienda-cataluna-joven).',
+    },
   ],
   summaryTitle: 'En resumen, antes de las arras',
   summary: [

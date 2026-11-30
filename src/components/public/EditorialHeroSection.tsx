@@ -10,7 +10,8 @@ interface EditorialHeroSectionProps {
 export const EditorialHeroSection: React.FC<EditorialHeroSectionProps> = ({
   onOpenConsultation,
 }) => {
-  const { messages } = useLanguage();
+  const { messages, currentLanguage } = useLanguage();
+  const zh = currentLanguage === 'zh';
   const { hero } = messages;
 
   return (
@@ -91,14 +92,14 @@ export const EditorialHeroSection: React.FC<EditorialHeroSectionProps> = ({
             <div className="relative border border-[#E8E2D5] p-2.5 sm:p-3.5 bg-[#FBF9F3] shadow-xs flex-1 flex flex-col">
               <img
                 src={BRAND_IMAGES.arquitecturaCasa}
-                alt="Arquitectura y estilo de vida en la Costa Dorada y el Garraf"
+                alt={zh ? '黄金海岸与加拉夫的建筑与生活方式' : 'Arquitectura y estilo de vida en la Costa Dorada y el Garraf'}
                 className="w-full h-full min-h-[380px] sm:min-h-[460px] lg:min-h-[500px] object-cover object-center"
                 loading="eager"
                 referrerPolicy="no-referrer"
               />
               <div className="mt-2.5 text-[11px] font-sans text-[#5C574E] tracking-wider uppercase flex justify-between">
-                <span>Arquitectura & Estilo de Vida</span>
-                <span>Costa Dorada & Garraf</span>
+                <span>{zh ? '建筑与生活方式' : 'Arquitectura & Estilo de Vida'}</span>
+                <span>{zh ? '黄金海岸与加拉夫' : 'Costa Dorada & Garraf'}</span>
               </div>
             </div>
           </div>

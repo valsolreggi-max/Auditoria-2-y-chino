@@ -101,7 +101,7 @@ export const FAQ_I18N: Record<Language, FAQPageContent> = {
                 text: 'Las viviendas turísticas que ya tenían título antes del decreto disponen de 5 años (hasta noviembre de 2028) para obtener la nueva licencia urbanística o cesar la actividad. El plazo puede prorrogarse 5 años más si el titular acredita que no puede compensar las pérdidas.',
               },
             ],
-            concludingText: 'Antes de formalizar la compra de una propiedad turística en el Garraf o Costa Daurada, reviso antes la situación urbanística, para saber si la actividad podrá mantenerse legalmente.',
+            concludingText: 'Antes de formalizar la compra de una propiedad turística en el Garraf o Costa Dorada, reviso antes la situación urbanística, para saber si la actividad podrá mantenerse legalmente.',
           },
           {
             id: 4,
@@ -158,7 +158,7 @@ export const FAQ_I18N: Record<Language, FAQPageContent> = {
         items: [
           {
             id: 9,
-            question: '9. Si quiero COMPRAR una vivienda en el Garraf o Costa Daurada, ¿cómo me ayuda Golden Coast?',
+            question: '9. Si quiero COMPRAR una vivienda en el Garraf o Costa Dorada, ¿cómo me ayuda Golden Coast?',
             answerIntroduction: 'Actúo como tu Personal Shopper Inmobiliario para defender tus intereses frente a las agencias vendedoras. Analizo tus necesidades y tu presupuesto, hago la búsqueda personalizada, filtro las opciones que realmente encajan, reviso la documentación de la finca (cargas, nota simple, situación urbanística) y negocio el mejor precio y condiciones en tu nombre hasta la firma en notaría.',
           },
           {
@@ -265,7 +265,7 @@ export const FAQ_I18N: Record<Language, FAQPageContent> = {
                 text: 'Holiday rentals that were already registered before the decree have 5 years (until November 2028) to obtain the new planning licence or stop the activity. This period can be extended by 5 more years if the owner proves they cannot offset their losses.',
               },
             ],
-            concludingText: 'Before completing the purchase of a holiday-rental property in the Garraf or on the Costa Daurada, Golden Coast carries out a prior planning audit to check whether the activity can legally continue.',
+            concludingText: 'Before completing the purchase of a holiday-rental property in the Garraf or on the Costa Dorada, Golden Coast carries out a prior planning audit to check whether the activity can legally continue.',
           },
           {
             id: 4,
@@ -322,7 +322,7 @@ export const FAQ_I18N: Record<Language, FAQPageContent> = {
         items: [
           {
             id: 9,
-            question: '9. If I want to BUY a home in the Garraf or on the Costa Daurada, how does Golden Coast help me?',
+            question: '9. If I want to BUY a home in the Garraf or on the Costa Dorada, how does Golden Coast help me?',
             answerIntroduction: 'I act as your property buyer’s agent (Personal Shopper) to protect your interests in front of the selling agencies. I analyse your needs and budget, carry out a personalised search, filter the options that really fit, check the property’s documentation (charges, land registry extract or nota simple, planning status) and negotiate the best price and terms on your behalf through to signing at the notary.',
           },
           {
@@ -429,7 +429,7 @@ export const FAQ_I18N: Record<Language, FAQPageContent> = {
                 text: 'Ferienwohnungen, die bereits vor dem Dekret registriert waren, haben 5 Jahre Zeit (bis November 2028), um die neue städtebauliche Genehmigung zu erhalten oder die Tätigkeit einzustellen. Die Frist kann um weitere 5 Jahre verlängert werden, wenn der Inhaber nachweist, dass er seine Verluste nicht ausgleichen kann.',
               },
             ],
-            concludingText: 'Bevor Sie eine touristisch genutzte Immobilie im Garraf oder an der Costa Daurada kaufen, führt Golden Coast eine vorherige städtebauliche Prüfung durch, um festzustellen, ob die Tätigkeit rechtlich fortgeführt werden kann.',
+            concludingText: 'Bevor Sie eine touristisch genutzte Immobilie im Garraf oder an der Costa Dorada kaufen, führt Golden Coast eine vorherige städtebauliche Prüfung durch, um festzustellen, ob die Tätigkeit rechtlich fortgeführt werden kann.',
           },
           {
             id: 4,
@@ -486,7 +486,7 @@ export const FAQ_I18N: Record<Language, FAQPageContent> = {
         items: [
           {
             id: 9,
-            question: '9. Wenn ich im Garraf oder an der Costa Daurada eine Wohnung KAUFEN möchte, wie hilft mir Golden Coast?',
+            question: '9. Wenn ich im Garraf oder an der Costa Dorada eine Wohnung KAUFEN möchte, wie hilft mir Golden Coast?',
             answerIntroduction: 'Ich handle als Ihre persönliche Immobilienberaterin auf Käuferseite (Personal Shopper) und vertrete Ihre Interessen gegenüber den Verkaufsmaklern. Ich analysiere Ihre Bedürfnisse und Ihr Budget, suche gezielt, filtere die wirklich passenden Optionen, prüfe die Unterlagen der Immobilie (Belastungen, Grundbuchauszug bzw. nota simple, städtebauliche Situation) und verhandle in Ihrem Namen den besten Preis und die besten Bedingungen bis zur Unterzeichnung beim Notar.',
           },
           {
@@ -593,7 +593,7 @@ export const FAQ_I18N: Record<Language, FAQPageContent> = {
                 text: 'Les logements touristiques déjà enregistrés avant le décret disposent de 5 ans (jusqu’en novembre 2028) pour obtenir la nouvelle licence d’urbanisme ou cesser l’activité. Ce délai peut être prolongé de 5 ans si le titulaire prouve qu’il ne peut pas compenser ses pertes.',
               },
             ],
-            concludingText: 'Avant de finaliser l’achat d’un bien à usage touristique dans le Garraf ou sur la Costa Daurada, Golden Coast réalise un audit urbanistique préalable pour vérifier si l’activité pourra légalement se poursuivre.',
+            concludingText: 'Avant de finaliser l’achat d’un bien à usage touristique dans le Garraf ou sur la Costa Dorada, Golden Coast réalise un audit urbanistique préalable pour vérifier si l’activité pourra légalement se poursuivre.',
           },
           {
             id: 4,
@@ -650,7 +650,7 @@ export const FAQ_I18N: Record<Language, FAQPageContent> = {
         items: [
           {
             id: 9,
-            question: '9. Si je veux ACHETER un logement dans le Garraf ou sur la Costa Daurada, comment Golden Coast m’aide-t-il ?',
+            question: '9. Si je veux ACHETER un logement dans le Garraf ou sur la Costa Dorada, comment Golden Coast m’aide-t-il ?',
             answerIntroduction: 'J’agis comme votre chasseuse immobilière (Personal Shopper) pour défendre vos intérêts face aux agences des vendeurs. J’analyse vos besoins et votre budget, je mène une recherche personnalisée, je sélectionne les options qui vous correspondent vraiment, je vérifie les documents du bien (charges, extrait du registre foncier ou nota simple, situation urbanistique) et je négocie en votre nom le meilleur prix et les meilleures conditions jusqu’à la signature chez le notaire.',
           },
           {
@@ -702,7 +702,7 @@ export const FAQ_I18N: Record<Language, FAQPageContent> = {
   },
   zh: {
     headerEyebrow: '常见问题 · GOLDEN COAST',
-    headerTitle: '每个疑问，都有清晰的答案和严谨的法律依据。',
+    headerTitle: '每个疑问，都有清晰的答案。',
     headerSubtitle: '透明的信息是安心的基础。我在这里解答关于房产管理、买卖和出租最常见的问题。',
     expandAll: '全部展开',
     collapseAll: '全部收起',
@@ -720,7 +720,7 @@ export const FAQ_I18N: Record<Language, FAQPageContent> = {
           {
             id: 1,
             question: '1. 如果我的房子位于“住房市场紧张区”（zona tensionada），我是否必须把租金降到参考指数（Índice de Referencia）的价格？如果指数高于我原来的租金，我可以涨租吗？',
-            answerIntroduction: '这取决于您作为业主的类型以及房产的出租历史（《城市租赁法》LAU 第 17 条，依据第 12/2023 号《住房权法》及第 29/2026 号王室法令修订后的版本）：',
+            answerIntroduction: '这取决于您作为业主的类型以及房产的出租历史（《城市租赁法》LAU 第 17 条，依据第 12/2023 号《住房权利法》及第 29/2026 号皇家法令修订后的版本）：',
             callout1: {
               title: '如果参考指数低于上一份合同的租金（例如：您原来租 850 欧元，指数为 780 欧元）：',
               text: '如果您是小业主（根据所在区域的划定，拥有少于 5 套或 10 套房产），并且该房产在过去 5 年内曾经出租，您并不需要把起始租金降到 780 欧元。法律允许您以上一份合同约定的租金（850 欧元）作为上限。必须降到指数上限的义务适用于大业主；只有在认定住房市场紧张区的决议有此规定时，才同样适用于过去 5 年内没有出租过的房产。',
@@ -737,7 +737,7 @@ export const FAQ_I18N: Record<Language, FAQPageContent> = {
             question: '2. 在新合同中，我可以向租客收取房产税（IBI）、物业费和垃圾处理费吗？',
             answerIntroduction: '',
             calloutTop: '房产相关的税费（IBI 房产税和垃圾处理费）不可以：自 2026 年 10 月 8 日起，法律禁止让租客承担。物业费只有在明确约定的情况下才可以；在住房市场紧张区，还必须是上一份合同中已经由租客承担的。',
-            concludingText: '第 29/2026 号王室法令已于 2026 年 11 月 12 日获西班牙议会确认，它修改了《城市租赁法》LAU 第 20.1 条：与房产相关的税费在任何情况下都不得强加给租客，除非租客本人就是纳税义务人。此外，在住房市场紧张区，新合同不得让租客承担上一份合同中没有的费用（LAU 第 17.6 条），试图这样做的条款无效（LAU 第 6 条）。如果您的合同是在此日期之前签订的，请联系我：每个情况都值得逐一核查。',
+            concludingText: '第 29/2026 号皇家法令已于 2026 年 11 月 12 日获西班牙议会确认，它修改了《城市租赁法》LAU 第 20.1 条：与房产相关的税费在任何情况下都不得强加给租客，除非租客本人就是纳税义务人。此外，在住房市场紧张区，新合同不得让租客承担上一份合同中没有的费用（LAU 第 17.6 条），试图这样做的条款无效（LAU 第 6 条）。如果您的合同是在此日期之前签订的，请联系我：每个情况都值得逐一核查。',
           },
           {
             id: 3,
@@ -757,12 +757,12 @@ export const FAQ_I18N: Record<Language, FAQPageContent> = {
                 text: '在该法令之前已经登记的旅游住房，有 5 年时间（至 2028 年 11 月）取得新的城市规划许可，否则必须停止经营。如果持有人证明无法弥补损失，这一期限可以再延长 5 年。',
               },
             ],
-            concludingText: '在加拉夫（Garraf）或黄金海岸（Costa Daurada）正式购买旅游出租房产之前，Golden Coast 会先进行城市规划审查，确认该经营活动在法律上能否继续。',
+            concludingText: '在加拉夫（Garraf）或黄金海岸（Costa Dorada）正式购买旅游出租房产之前，我会先进行城市规划审查，确认该经营活动在法律上能否继续。',
           },
           {
             id: 4,
             question: '4. 对于度假出租或短期出租，我可以只购买单项服务，而不委托全面管理吗？',
-            answerIntroduction: '可以。Golden Coast 会根据您真正的需要量身定制方案。在锡切斯、维拉诺瓦（Vilanova i la Geltrú）、库贝列斯、库尼特、塞古尔德卡拉费尔（Segur de Calafell）和卡拉费尔等市镇，无论是度假出租（最长 31 晚），还是短期出租（32 晚或 1 个月起，最长 12 个月），您都可以选择 360° 全面管理，或按需选择单项服务：钥匙交接（入住/退房）、依法起草短期租赁合同、含水电气读数的物品清单、协调清洁与洗衣服务，或 24/7 故障处理。',
+            answerIntroduction: '可以。我会根据您真正的需要量身定制方案。在锡切斯、维拉诺瓦（Vilanova i la Geltrú）、库贝列斯、库尼特、塞古尔（Segur de Calafell）和卡拉费尔等市镇，无论是度假出租（最长 31 晚），还是短期出租（32 晚或 1 个月起，最长 12 个月），您都可以选择 360° 全面管理，或按需选择单项服务：钥匙交接（入住/退房）、依法起草短期租赁合同、含水电气读数的物品清单、协调清洁与洗衣服务，或 24/7 故障处理。',
           },
           {
             id: 5,
@@ -792,7 +792,7 @@ export const FAQ_I18N: Record<Language, FAQPageContent> = {
         items: [
           {
             id: 6,
-            question: '6. 你们如何计算我房子的真实市场价值，以便卖出最好的价格？',
+            question: '6. 您如何评估我房子的真实市场价值，以便卖出最好的价格？',
             answerIntroduction: '房产门户网站的自动估价往往基于被抬高的挂牌价，而我结合自己的西班牙房地产鉴定资格（Perito Judicial Inmobiliario）和房地产经纪人（API）资格，对比不动产登记处（Registro de la Propiedad）中真实成交的交易。我会评估房屋的技术状况、法律状况、能源效率以及具有实际购买力的需求，从而定出有竞争力的价格，在不让房子滞销的前提下实现最大收益。',
           },
           {
@@ -809,13 +809,13 @@ export const FAQ_I18N: Record<Language, FAQPageContent> = {
       },
       {
         blockNumber: '第三部分',
-        blockTitle: '第三部分：买家服务、移居安置（Relocation）与法律保障',
-        buttonLabel: '3. 买家、移居与法律',
+        blockTitle: '第三部分：买家服务、移居安置（Relocation）与法律要点',
+        buttonLabel: '3. 买家、移居与法律要点',
         items: [
           {
             id: 9,
             question: '9. 如果我想在加拉夫或黄金海岸买房，Golden Coast 能怎样帮我？',
-            answerIntroduction: '我作为您的专属房产买手（Personal Shopper），在面对卖方中介时维护您的利益。我会分析您的需求和预算，进行个性化搜寻，筛选出真正合适的房源，审查房产的相关文件（负担、房产登记摘要 nota simple、城市规划状况），并代表您谈判最好的价格和条件，直到在公证处签约。',
+            answerIntroduction: '我作为您的专属房产买手（Personal Shopper），在面对卖方中介时维护您的利益。我会分析您的需求和预算，进行个性化搜寻，筛选出真正合适的房源，审查房产的相关文件（产权负担（抵押、查封等）、房产登记摘要 nota simple、城市规划状况），并代表您谈判最好的价格和条件，直到在公证处签约。',
           },
           {
             id: 10,

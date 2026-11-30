@@ -197,6 +197,10 @@ export const fr: BlogPostContent = {
       type: 'p',
       text: 'Bien acheter, ce n’est pas trouver la maison parfaite. C’est savoir exactement ce que vous achetez, ce que vous devrez réparer et ce que le bien vaut vraiment, avant de signer quoi que ce soit. Une peinture neuve, la précipitation et un prix attractif sont justement ce qui pousse à sauter ces étapes.',
     },
+    {
+      type: 'p',
+      text: '**Vous êtes jeune et achetez votre premier logement ?** Lisez [Acheter son premier logement en Catalogne quand on est jeune](https://www.goldencoastpropertyadvisory.com/fr/blog/premier-achat-immobilier-catalogne-jeunes).',
+    },
   ],
   summaryTitle: 'En bref, avant de verser des arrhes',
   summary: [

@@ -29,7 +29,7 @@ export const TestimoniosPage: React.FC = () => {
     },
     zh: {
       title: '客户评价与成功案例 | Golden Coast Property Advisory',
-      description: '海内外高净值购房者、业主与投资者在西班牙黄金海岸及加拉夫置业的真实评价。由 Valeria Reggi 全程法律审验与私享陪伴。',
+      description: '海内外购房者、业主与投资者在西班牙黄金海岸及加拉夫置业的真实评价。由 Valeria Reggi 全程陪伴。',
     },
   }[currentLanguage];
 

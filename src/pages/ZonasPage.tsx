@@ -42,7 +42,7 @@ export const ZonasPage: React.FC = () => {
     },
     zh: {
       eyebrow: '地缘深谙 · 宜居黄金海岸',
-      title: '您正计划在这些优质黄金地段置业或长租吗？',
+      title: '您正计划在这些优质黄金地段购房或租房吗？',
       subtitle: '选对生活街区与甄选房产本身同等关键。我将全程为您导航，寻找契合您生活节奏与资产规划的理想居所。',
       exploreBtn: '探索投资机遇',
       contactBtn: '预约咨询 Valeria',
@@ -73,8 +73,8 @@ export const ZonasPage: React.FC = () => {
       description: 'Guide immobilier de la Costa Dorada et du Garraf : Sitges, Vilanova i la Geltrú, Cubelles, Cunit et Calafell. Mode de vie méditerranéen et conseil local.',
     },
     zh: {
-      title: '黄金海岸与加拉夫地带置业指南 | 锡切斯、维拉诺瓦、库贝尔斯与卡拉费尔',
-      description: '西班牙黄金海岸（Costa Dorada）与加拉夫（Garraf）顶级地段置业生活指南：锡切斯（Sitges）、维拉诺瓦（Vilanova）、库贝尔斯、库尼特与卡拉费尔。私享海岸生活与全流程买方顾问。',
+      title: '黄金海岸与加拉夫地带置业指南 | 锡切斯、维拉诺瓦、库贝列斯与卡拉费尔',
+      description: '西班牙黄金海岸（Costa Dorada）与加拉夫（Garraf）置业生活指南：锡切斯（Sitges）、维拉诺瓦（Vilanova）、库贝列斯、库尼特与卡拉费尔。海岸生活与全流程买方顾问。',
     },
   }[currentLanguage];
 

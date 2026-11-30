@@ -29,7 +29,7 @@ export const SobreMiPage: React.FC = () => {
     },
     zh: {
       title: '关于我 — Valeria Reggi | 房地产经纪人 (API) 与 Perito Judicial Inmobiliario',
-      description: '走近 Valeria Reggi：具备 API 房地产经纪人资格、持有西班牙“Perito Judicial Inmobiliario”房地产鉴定资格、租赁法专家。六年多深耕西班牙黄金海岸与加拉夫，为全球高净值家族与投资者提供独立、严谨的私享置业顾问服务。',
+      description: '走近 Valeria Reggi：具备 API 房地产经纪人资格、持有西班牙“Perito Judicial Inmobiliario”房地产鉴定资格、租赁法专家。房地产行业经验六年以上，在黄金海岸与加拉夫为国际家庭和投资者提供独立、严谨的置业顾问服务。',
     },
   }[currentLanguage];
 
@@ -129,7 +129,7 @@ export const SobreMiPage: React.FC = () => {
                   {footer.cred2}
                 </h3>
                 <p className="text-xs text-[#5C574E] mt-0.5 font-sans leading-snug">
-                  Inmobiliario
+                  {currentLanguage === 'zh' ? '房地产鉴定' : 'Inmobiliario'}
                 </p>
               </div>
             </div>
@@ -141,7 +141,7 @@ export const SobreMiPage: React.FC = () => {
               </div>
               <div>
                 <h3 className="font-serif text-base sm:text-lg text-[#24211D] font-medium tracking-wide">
-                  Especialista
+                  {currentLanguage === 'zh' ? '专长' : 'Especialista'}
                 </h3>
                 <p className="text-xs text-[#5C574E] mt-0.5 font-sans leading-snug">
                   {footer.cred3}

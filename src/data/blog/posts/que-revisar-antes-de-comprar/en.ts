@@ -197,6 +197,10 @@ export const en: BlogPostContent = {
       type: 'p',
       text: 'Buying well is not about finding the perfect house. It is about knowing exactly what you are buying, what you will have to fix and what it is really worth, before you sign anything. Fresh paint, time pressure and an attractive price are exactly what make people skip these steps.',
     },
+    {
+      type: 'p',
+      text: '**Young and buying your first home?** Read [Buying your first home in Catalonia when you are young](https://www.goldencoastpropertyadvisory.com/en/blog/buying-first-home-catalonia-under-35).',
+    },
   ],
   summaryTitle: 'In short, before you pay a deposit',
   summary: [
