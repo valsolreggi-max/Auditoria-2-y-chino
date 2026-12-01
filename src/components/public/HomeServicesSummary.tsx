@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowRight, Home, Key, Calendar, Compass, MoveRight } from 'lucide-react';
+import { ArrowRight, Home, Key, Calendar, Compass, MoveRight, FileText } from 'lucide-react';
 import { useLanguage } from '../../i18n';
 
 export const HomeServicesSummary: React.FC = () => {
@@ -38,7 +38,11 @@ export const HomeServicesSummary: React.FC = () => {
       desc: homeServices.s5Desc,
       icon: MoveRight,
     },
+    ...(homeServices.s6Title && homeServices.s6Desc
+      ? [{ num: '06', title: homeServices.s6Title, desc: homeServices.s6Desc, icon: FileText }]
+      : []),
   ];
+  const gridCols = services.length === 6 ? 'lg:grid-cols-3' : 'lg:grid-cols-5';
 
   return (
     <section className="py-20 sm:py-28 bg-[#F5F2EA] border-b border-[#E8E2D5]">
@@ -67,7 +71,7 @@ export const HomeServicesSummary: React.FC = () => {
         </div>
 
         {/* 5 Compact Services Grid */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-5 mb-12">
+        <div className={`grid grid-cols-1 sm:grid-cols-2 ${gridCols} gap-5 mb-12`}>
           {services.map((service) => {
             const Icon = service.icon;
             return (

@@ -42,26 +42,39 @@ export interface ServicesPageContent {
   bottomBtnContact: string;
   ownerServices: OwnerServiceItem[];
   buyerServices: BuyerServiceItem[];
+  /** Si es true, el nombre del servicio es el H2 y el headline va debajo como frase corta. */
+  titlesAsHeadings?: boolean;
+  /** Bloque de informes periciales (opcional por idioma). */
+  expertSectionEyebrow?: string;
+  expertServices?: BuyerServiceItem[];
+  /** Título y descripción para buscadores (opcional por idioma). */
+  seoTitle?: string;
+  seoDescription?: string;
 }
 
 export const SERVICES_I18N: Record<Language, ServicesPageContent> = {
   es: {
     headerEyebrow: 'SERVICIOS',
-    headerTitle: 'Un acompañamiento personalizado para cada etapa de tu proyecto inmobiliario.',
+    headerTitle: 'Servicios inmobiliarios en la Costa Dorada y la Costa del Garraf',
+    seoTitle: 'Servicios Inmobiliarios en Costa Dorada y Costa del Garraf | Golden Coast',
+    seoDescription:
+      'Alquiler turístico, temporal y de larga duración, venta de viviendas, personal shopper inmobiliario, reubicación e informes periciales inmobiliarios en la Costa Dorada y la Costa del Garraf, con una API diplomada.',
+    titlesAsHeadings: true,
     ownerSectionEyebrow: '¿TIENES UNA PROPIEDAD?',
     buyerSectionEyebrow: '¿BUSCAS UNA PROPIEDAD?',
+    expertSectionEyebrow: '¿NECESITAS SABER CUÁNTO VALE UNA VIVIENDA?',
     howCanIHelp: '¿Cómo puedo ayudarte?',
-    bottomEyebrow: 'TITULACIONES Y ESPECIALIDAD INMOBILIARIA',
-    bottomTitle: '¿Tienes dudas sobre qué modalidad de gestión se adapta mejor a tu vivienda?',
-    bottomSubtitle: 'Analizo tu propiedad y tus objetivos para diseñar una propuesta inmobiliaria a tu medida.',
+    bottomEyebrow: 'CUÉNTAME TU CASO',
+    bottomTitle: '¿No sabes qué servicio necesitas?',
+    bottomSubtitle: 'Escucho tu situación y tus objetivos, y te propongo el servicio que mejor se adapta a ti.',
     bottomBtnConsult: 'Consultar sobre mi propiedad',
     bottomBtnContact: 'Ir a formulario de contacto',
     ownerServices: [
       {
         id: 'alquiler-vacacional',
         number: '1',
-        title: 'ALQUILER VACACIONAL',
-        headline: 'La tranquilidad de delegar la gestión de tu alquiler vacacional.',
+        title: 'Gestión de alquiler turístico',
+        headline: 'Me ocupo de tu vivienda turística, desde la puesta a punto hasta la atención a los huéspedes.',
         intro:
           'Cada propietario tiene necesidades diferentes. Por eso adapto el servicio a cada vivienda, ofreciendo desde gestiones puntuales hasta una gestión integral del alquiler vacacional en Sitges, Vilanova i la Geltrú, Cubelles, Cunit, Segur de Calafell y Calafell.',
         steps: [
@@ -93,8 +106,8 @@ export const SERVICES_I18N: Record<Language, ServicesPageContent> = {
       {
         id: 'alquiler-temporal',
         number: '2',
-        title: 'ALQUILER TEMPORAL',
-        headline: 'La tranquilidad de un alquiler temporal bien gestionado desde el principio.',
+        title: 'Alquiler temporal',
+        headline: 'Un contrato de temporada bien redactado y un alquiler gestionado desde el primer día.',
         intro:
           'Cada alquiler temporal responde a una necesidad diferente. Por eso estudio cada caso de forma individual para ofrecer un asesoramiento adaptado tanto al propietario como a la vivienda.',
         steps: [
@@ -126,8 +139,8 @@ export const SERVICES_I18N: Record<Language, ServicesPageContent> = {
       {
         id: 'alquiler-larga-duracion',
         number: '3',
-        title: 'ALQUILER DE LARGA DURACIÓN',
-        headline: 'La tranquilidad de elegir al inquilino adecuado desde el primer momento.',
+        title: 'Alquiler de larga duración',
+        headline: 'Selección del inquilino, contrato y acompañamiento hasta la entrega de llaves.',
         intro:
           'Un alquiler de larga duración es una decisión importante. Elegir al inquilino adecuado, estudiar cada candidatura y preparar correctamente toda la documentación es la mejor forma de proteger tu vivienda desde el primer día.',
         steps: [
@@ -159,8 +172,8 @@ export const SERVICES_I18N: Record<Language, ServicesPageContent> = {
       {
         id: 'venta-de-propiedades',
         number: '4',
-        title: 'VENTA DE PROPIEDADES',
-        headline: 'La tranquilidad de vender tu propiedad con una estrategia bien definida.',
+        title: 'Venta de viviendas',
+        headline: 'Una valoración técnica y una estrategia de venta pensada para tu vivienda.',
         intro:
           'Cada vivienda es diferente. Por eso, antes de salir al mercado, realizo una valoración técnica y diseño una estrategia personalizada para conseguir la mejor venta posible.',
         steps: [
@@ -194,8 +207,8 @@ export const SERVICES_I18N: Record<Language, ServicesPageContent> = {
       {
         id: 'compra-de-vivienda',
         number: '5',
-        title: 'COMPRA DE VIVIENDA PERSONALIZADA',
-        headline: 'La tranquilidad de entender tu proyecto y encontrar la vivienda adecuada.',
+        title: 'Personal shopper inmobiliario: compra de vivienda',
+        headline: 'Busco, analizo y negocio la vivienda por ti, desde la primera conversación hasta la notaría.',
         intro:
           'Cada compra es diferente. Empiezo escuchando qué necesitas y cuál es tu objetivo. A partir de ahí realizo una búsqueda personalizada, analizo cada oportunidad y te acompaño durante todo el proceso en la Costa Dorada y el Garraf.',
         steps: [
@@ -226,8 +239,8 @@ export const SERVICES_I18N: Record<Language, ServicesPageContent> = {
       {
         id: 'reubicacion-espana',
         number: '6',
-        title: 'REUBICACIÓN EN ESPAÑA',
-        headline: 'La tranquilidad de empezar una nueva etapa con el acompañamiento adecuado.',
+        title: 'Reubicación en España (relocation)',
+        headline: 'Vivienda, trámites y primeros pasos para instalarte en la Costa Dorada y la Costa del Garraf.',
         intro:
           'Mudarse a otro país implica mucho más que encontrar una vivienda. Te acompaño antes, durante y después de tu llegada a España para que todo el proceso sea sencillo y sin sorpresas.',
         steps: [
@@ -256,24 +269,63 @@ export const SERVICES_I18N: Record<Language, ServicesPageContent> = {
         consultationType: 'general',
       },
     ],
+    expertServices: [
+      {
+        id: 'informes-periciales',
+        number: '7',
+        title: 'Informes periciales inmobiliarios',
+        headline: 'Valoraciones de viviendas para herencias, divorcios, repartos entre propietarios y procedimientos judiciales.',
+        intro:
+          'Cuando hay que saber cuánto vale una vivienda y dejarlo por escrito, un informe claro y bien fundamentado marca la diferencia. Como Perito Judicial Inmobiliario diplomada, elaboro informes de valoración para particulares y para sus abogados, también como perito de parte en un procedimiento judicial.',
+        steps: [
+          {
+            step: '01',
+            title: 'Estudio el encargo',
+            desc: 'Escucho tu caso o el de tu abogado, reviso la documentación de la vivienda (escritura, nota simple, catastro) y te explico qué incluirá el informe.',
+          },
+          {
+            step: '02',
+            title: 'Visito la vivienda',
+            desc: 'Inspecciono el inmueble, compruebo su estado y su situación urbanística y tomo las medidas y fotografías necesarias.',
+          },
+          {
+            step: '03',
+            title: 'Elaboro el informe',
+            desc: 'Valoro la vivienda con métodos reconocidos y redacto un informe ordenado y razonado, con sus conclusiones.',
+          },
+          {
+            step: '04',
+            title: 'Ratifico el informe en el juicio',
+            desc: 'Si el procedimiento lo requiere, comparezco ante el juzgado como perito de parte para fundamentar la valoración y responder a cualquier pregunta sobre ella.',
+          },
+        ],
+        ctaText: 'Solicitar presupuesto',
+        consultationType: 'general',
+      },
+    ],
   },
   en: {
     headerEyebrow: 'SERVICES',
-    headerTitle: 'Tailored guidance for every stage of your real estate journey.',
+    headerTitle: 'Real estate services on the Costa Dorada and the Costa del Garraf',
+    seoTitle: 'Real Estate Services on the Costa Dorada & Costa del Garraf | Golden Coast',
+    seoDescription:
+      'Holiday, seasonal and long-term rental management, home sales, buyer’s agent services, relocation and property valuation reports on the Costa Dorada and the Costa del Garraf, by a qualified estate agent (API).',
+    titlesAsHeadings: true,
+    expertSectionEyebrow: 'DO YOU NEED TO KNOW WHAT A PROPERTY IS WORTH?',
     ownerSectionEyebrow: 'DO YOU OWN A PROPERTY?',
     buyerSectionEyebrow: 'LOOKING TO ACQUIRE A PROPERTY?',
     howCanIHelp: 'How can I assist you?',
-    bottomEyebrow: 'QUALIFICATIONS & PROPERTY EXPERTISE',
-    bottomTitle: 'Unsure which management model best fits your property?',
-    bottomSubtitle: 'I assess your property and your goals to design a property strategy tailored to you.',
+    bottomEyebrow: 'TELL ME ABOUT YOUR CASE',
+    bottomTitle: 'Not sure which service you need?',
+    bottomSubtitle: 'I listen to your situation and your goals, and suggest the service that suits you best.',
     bottomBtnConsult: 'Inquire about my property',
     bottomBtnContact: 'Go to contact form',
     ownerServices: [
       {
         id: 'alquiler-vacacional',
         number: '1',
-        title: 'HOLIDAY RENTAL MANAGEMENT',
-        headline: 'The peace of mind of delegating your holiday rental management.',
+        title: 'Holiday rental management',
+        headline: 'I look after your holiday let, from getting it ready to caring for your guests.',
         intro:
           'Every owner has distinct needs. I tailor services to each home, providing everything from punctual coordination to full turnkey holiday rental management across Sitges, Vilanova i la Geltrú, Cubelles, Cunit, Segur, and Calafell.',
         steps: [
@@ -305,8 +357,8 @@ export const SERVICES_I18N: Record<Language, ServicesPageContent> = {
       {
         id: 'alquiler-temporal',
         number: '2',
-        title: 'SEASONAL RENTALS',
-        headline: 'The peace of mind of a seasonal rental meticulously structured from day one.',
+        title: 'Seasonal rentals',
+        headline: 'A well-drafted seasonal lease and a rental managed from day one.',
         intro:
           'Seasonal tenancies serve specific needs. I analyze each case individually to deliver guidance harmonized with both owner expectations and strict statutory frameworks.',
         steps: [
@@ -338,8 +390,8 @@ export const SERVICES_I18N: Record<Language, ServicesPageContent> = {
       {
         id: 'alquiler-larga-duracion',
         number: '3',
-        title: 'LONG-TERM LEASING',
-        headline: 'The peace of mind of selecting the right tenant from the very start.',
+        title: 'Long-term rentals',
+        headline: 'Tenant selection, the contract and support until the keys are handed over.',
         intro:
           'Long-term leasing is a consequential commitment. Vetting prospective tenants diligently and executing airtight documentation is the foremost defense of your asset.',
         steps: [
@@ -371,14 +423,14 @@ export const SERVICES_I18N: Record<Language, ServicesPageContent> = {
       {
         id: 'venta-de-propiedades',
         number: '4',
-        title: 'PROPERTY SALES',
-        headline: 'The peace of mind of selling your home with a clear, forensic strategy.',
+        title: 'Home sales',
+        headline: 'A technical valuation and a sales strategy designed for your home.',
         intro:
-          'Every property has distinctive merits. Prior to market launch, I perform a forensic technical valuation and design a bespoke roadmap to achieve the highest transaction value.',
+          'Every property has distinctive merits. Prior to market launch, I carry out a technical valuation and design a bespoke roadmap to achieve the highest transaction value.',
         steps: [
           {
             step: '01',
-            title: 'Forensic Valuation',
+            title: 'Technical Valuation',
             desc: 'As a qualified estate agent (API) and holder of the Spanish “Perito Judicial Inmobiliario” qualification (real estate expert), I establish an authoritative market assessment and positioning.',
           },
           {
@@ -406,8 +458,8 @@ export const SERVICES_I18N: Record<Language, ServicesPageContent> = {
       {
         id: 'compra-de-vivienda',
         number: '5',
-        title: 'BESPOKE PROPERTY ACQUISITION',
-        headline: 'The peace of mind of having your vision understood and the ideal home secured.',
+        title: 'Buyer’s agent: buying a home',
+        headline: 'I search, assess and negotiate your new home for you, from our first conversation to the notary.',
         intro:
           'Every purchase is personal. I begin by listening closely to your lifestyle priorities and investment goals. From there, I conduct bespoke searches, conduct technical audits, and represent your interests across Costa Dorada and Garraf.',
         steps: [
@@ -438,8 +490,8 @@ export const SERVICES_I18N: Record<Language, ServicesPageContent> = {
       {
         id: 'reubicacion-espana',
         number: '6',
-        title: 'RELOCATION TO SPAIN',
-        headline: 'The peace of mind of beginning a new chapter with trusted local guardianship.',
+        title: 'Relocation to Spain',
+        headline: 'Housing, paperwork and first steps to settle on the Costa Dorada and the Costa del Garraf.',
         intro:
           'Moving across borders involves far more than securing four walls. I accompany you before, during, and after your arrival in Spain so your transition is seamless and stress-free.',
         steps: [
@@ -468,24 +520,63 @@ export const SERVICES_I18N: Record<Language, ServicesPageContent> = {
         consultationType: 'general',
       },
     ],
+    expertServices: [
+      {
+        id: 'informes-periciales',
+        number: '7',
+        title: 'Property valuation reports',
+        headline: 'Home valuations for inheritances, divorces, co-owner disputes and court proceedings.',
+        intro:
+          'When you need to know what a home is worth and have it in writing, a clear, well-reasoned report makes all the difference. As the holder of the Spanish “Perito Judicial Inmobiliario” qualification (real estate expert), I prepare valuation reports for individuals and their lawyers, including as the valuer instructed by one of the parties in court proceedings.',
+        steps: [
+          {
+            step: '01',
+            title: 'Reviewing the case',
+            desc: 'I listen to your case or your lawyer’s, review the property documents (title deed, land registry extract, cadastre) and explain what the report will include.',
+          },
+          {
+            step: '02',
+            title: 'Visiting the property',
+            desc: 'I inspect the property, check its condition and planning status, and take the necessary measurements and photographs.',
+          },
+          {
+            step: '03',
+            title: 'Writing the report',
+            desc: 'I value the property using recognised methods and write a clear, reasoned report with its conclusions.',
+          },
+          {
+            step: '04',
+            title: 'Confirming the report in court',
+            desc: 'If the proceedings require it, I appear in court as the valuer instructed by one of the parties to substantiate the valuation and answer any questions about it.',
+          },
+        ],
+        ctaText: 'Request a quote',
+        consultationType: 'general',
+      },
+    ],
   },
   de: {
     headerEyebrow: 'DIENSTLEISTUNGEN',
-    headerTitle: 'Individuelle Begleitung für jede Phase Ihres Immobilienvorhabens.',
+    headerTitle: 'Immobilienleistungen an der Costa Dorada und der Costa del Garraf',
+    seoTitle: 'Immobilienleistungen an der Costa Dorada & Costa del Garraf | Golden Coast',
+    seoDescription:
+      'Betreuung von Ferien-, Saison- und Langzeitvermietung, Immobilienverkauf, Personal Shopper für Käufer, Relocation und Wertgutachten an der Costa Dorada und der Costa del Garraf – durch eine diplomierte Immobilienmaklerin (API).',
+    titlesAsHeadings: true,
+    expertSectionEyebrow: 'MÜSSEN SIE WISSEN, WAS EINE IMMOBILIE WERT IST?',
     ownerSectionEyebrow: 'BESITZEN SIE EINE IMMOBILIE?',
     buyerSectionEyebrow: 'SUCHEN SIE EINE IMMOBILIE?',
     howCanIHelp: 'Wie kann ich Ihnen helfen?',
-    bottomEyebrow: 'QUALIFIKATIONEN & IMMOBILIENKOMPETENZ',
-    bottomTitle: 'Unsicher, welches Betreuungsmodell am besten zu Ihrer Immobilie passt?',
-    bottomSubtitle: 'Ich analysiere Ihr Objekt und Ihre Ziele für ein Immobilienkonzept, das zu Ihnen passt.',
+    bottomEyebrow: 'ERZÄHLEN SIE MIR VON IHREM FALL',
+    bottomTitle: 'Sie wissen nicht, welche Leistung Sie brauchen?',
+    bottomSubtitle: 'Ich höre mir Ihre Situation und Ihre Ziele an und schlage Ihnen die passende Leistung vor.',
     bottomBtnConsult: 'Beratung für meine Immobilie',
     bottomBtnContact: 'Zum Kontaktformular',
     ownerServices: [
       {
         id: 'alquiler-vacacional',
         number: '1',
-        title: 'FERIENVERMIETUNG',
-        headline: 'Die Gelassenheit, die Verwaltung Ihrer Ferienimmobilie in verlässliche Hände zu legen.',
+        title: 'Betreuung Ihrer Ferienvermietung',
+        headline: 'Ich kümmere mich um Ihre Ferienimmobilie – von der Vorbereitung bis zur Betreuung der Gäste.',
         intro:
           'Jeder Eigentümer hat individuelle Ansprüche. Daher passe ich meine Betreuung exakt an Ihre Immobilie an – von gezielten Einzelleistungen bis zum ganzheitlichen Rundum-Service in Sitges, Vilanova, Cubelles, Cunit, Segur und Calafell.',
         steps: [
@@ -517,8 +608,8 @@ export const SERVICES_I18N: Record<Language, ServicesPageContent> = {
       {
         id: 'alquiler-temporal',
         number: '2',
-        title: 'SAISONALE VERMIETUNG',
-        headline: 'Die Sicherheit einer von Beginn an juristisch fundierten befristeten Vermietung.',
+        title: 'Saisonale Vermietung',
+        headline: 'Ein sorgfältig aufgesetzter befristeter Mietvertrag und eine Vermietung, die vom ersten Tag an betreut wird.',
         intro:
           'Zeitmietverträge erfordern präzise Begründungen. Ich prüfe jeden Einzelfall individuell, um sowohl den Eigentümer als auch die Immobilie optimal zu schützen.',
         steps: [
@@ -550,8 +641,8 @@ export const SERVICES_I18N: Record<Language, ServicesPageContent> = {
       {
         id: 'alquiler-larga-duracion',
         number: '3',
-        title: 'LANGZEITVERMIETUNG',
-        headline: 'Die Gewissheit, von Anfang an den passenden Mieter an Ihrer Seite zu haben.',
+        title: 'Langzeitvermietung',
+        headline: 'Mieterauswahl, Mietvertrag und Begleitung bis zur Schlüsselübergabe.',
         intro:
           'Eine langfristige Vermietung ist eine weitreichende Entscheidung. Eine gewissenhafte Bonitätsprüfung und wasserdichte Verträge sind der beste Schutz für Ihr Eigentum.',
         steps: [
@@ -583,8 +674,8 @@ export const SERVICES_I18N: Record<Language, ServicesPageContent> = {
       {
         id: 'venta-de-propiedades',
         number: '4',
-        title: 'IMMOBILIENVERKAUF',
-        headline: 'Die Ruhe, Ihre Immobilie mit einer durchdachten Strategie zum besten Wert zu veräußern.',
+        title: 'Immobilienverkauf',
+        headline: 'Eine fachkundige Wertermittlung und eine Verkaufsstrategie, die zu Ihrer Immobilie passt.',
         intro:
           'Vor dem Markteintritt erstelle ich eine fundierte technische Bewertung und ein maßgeschneidertes Vertriebskonzept für den erfolgreichen Verkauf.',
         steps: [
@@ -618,8 +709,8 @@ export const SERVICES_I18N: Record<Language, ServicesPageContent> = {
       {
         id: 'compra-de-vivienda',
         number: '5',
-        title: 'MASSGESCHNEIDERTE IMMOBILIENSUCHE',
-        headline: 'Die Gelassenheit, Ihre Vorstellungen verstanden zu wissen und das richtige Objekt zu finden.',
+        title: 'Personal Shopper: Immobilienkauf',
+        headline: 'Ich suche, prüfe und verhandle Ihre neue Immobilie für Sie – vom ersten Gespräch bis zum Notar.',
         intro:
           'Jeder Kauf ist persönlich. Ich höre Ihnen aufmerksam zu, führe eine individuelle Suche durch, prüfe alle rechtlichen Aspekte und begleite Sie entlang der Costa Dorada und Garraf.',
         steps: [
@@ -650,8 +741,8 @@ export const SERVICES_I18N: Record<Language, ServicesPageContent> = {
       {
         id: 'reubicacion-espana',
         number: '6',
-        title: 'RELOCATION & EINLEBEN IN SPANIEN',
-        headline: 'Die Sicherheit, ein neues Kapitel mit der richtigen Vertrauensperson zu beginnen.',
+        title: 'Relocation nach Spanien',
+        headline: 'Wohnung, Formalitäten und erste Schritte, um sich an der Costa Dorada und der Costa del Garraf einzuleben.',
         intro:
           'Ein Umzug ins Ausland bedeutet viel mehr als vier Wände zu finden. Ich stehe Ihnen vor, während und nach Ihrer Ankunft in Spanien verlässlich zur Seite.',
         steps: [
@@ -680,24 +771,63 @@ export const SERVICES_I18N: Record<Language, ServicesPageContent> = {
         consultationType: 'general',
       },
     ],
+    expertServices: [
+      {
+        id: 'informes-periciales',
+        number: '7',
+        title: 'Wertgutachten für Immobilien',
+        headline: 'Immobilienbewertungen für Erbschaften, Scheidungen, Aufteilungen unter Miteigentümern und Gerichtsverfahren.',
+        intro:
+          'Wenn der Wert einer Immobilie feststehen und schriftlich festgehalten werden muss, macht ein klares, gut begründetes Gutachten den Unterschied. Mit der spanischen Qualifikation „Perito Judicial Inmobiliario“ erstelle ich Wertgutachten für Privatpersonen und ihre Anwälte, auch als Parteigutachterin in einem Gerichtsverfahren.',
+        steps: [
+          {
+            step: '01',
+            title: 'Prüfung des Auftrags',
+            desc: 'Ich höre mir Ihren Fall oder den Ihres Anwalts an, prüfe die Unterlagen der Immobilie (Kaufurkunde, Grundbuchauszug, Kataster) und erkläre Ihnen, was das Gutachten enthalten wird.',
+          },
+          {
+            step: '02',
+            title: 'Besichtigung',
+            desc: 'Ich besichtige die Immobilie, prüfe ihren Zustand und ihre baurechtliche Situation und nehme die nötigen Maße und Fotos auf.',
+          },
+          {
+            step: '03',
+            title: 'Erstellung des Gutachtens',
+            desc: 'Ich bewerte die Immobilie mit anerkannten Methoden und verfasse ein klares, begründetes Gutachten mit seinen Schlussfolgerungen.',
+          },
+          {
+            step: '04',
+            title: 'Bestätigung des Gutachtens vor Gericht',
+            desc: 'Wenn es das Verfahren erfordert, erscheine ich als Parteigutachterin vor Gericht, um die Bewertung zu begründen und alle Fragen dazu zu beantworten.',
+          },
+        ],
+        ctaText: 'Angebot anfordern',
+        consultationType: 'general',
+      },
+    ],
   },
   fr: {
     headerEyebrow: 'SERVICES',
-    headerTitle: 'Un accompagnement personnalisé pour chaque étape de votre projet immobilier.',
+    headerTitle: 'Services immobiliers sur la Costa Dorada et la Costa del Garraf',
+    seoTitle: 'Services Immobiliers sur la Costa Dorada & Costa del Garraf | Golden Coast',
+    seoDescription:
+      'Gestion de location saisonnière, temporaire et longue durée, vente de logements, chasseur immobilier, relocation et rapports d’expertise immobilière sur la Costa Dorada et la Costa del Garraf, par une agente immobilière diplômée (API).',
+    titlesAsHeadings: true,
+    expertSectionEyebrow: 'BESOIN DE CONNAÎTRE LA VALEUR D’UN LOGEMENT ?',
     ownerSectionEyebrow: 'VOUS POSSÉDEZ UN BIEN IMMOBILIER ?',
     buyerSectionEyebrow: 'VOUS RECHERCHEZ UN BIEN ?',
     howCanIHelp: 'Comment puis-je vous accompagner ?',
-    bottomEyebrow: 'DIPLÔMES & EXPERTISE IMMOBILIÈRE',
-    bottomTitle: 'Des doutes sur la formule de gestion la plus adaptée à votre logement ?',
-    bottomSubtitle: 'J’analyse votre bien et vos objectifs pour bâtir une proposition sur mesure.',
+    bottomEyebrow: 'PARLEZ-MOI DE VOTRE SITUATION',
+    bottomTitle: 'Vous ne savez pas quel service choisir ?',
+    bottomSubtitle: 'J’écoute votre situation et vos objectifs, et je vous propose le service le plus adapté.',
     bottomBtnConsult: 'Consulter pour mon bien',
     bottomBtnContact: 'Aller au formulaire de contact',
     ownerServices: [
       {
         id: 'alquiler-vacacional',
         number: '1',
-        title: 'LOCATION SAISONNIÈRE',
-        headline: 'La sérénité de déléguer la gestion de votre location de vacances.',
+        title: 'Gestion de location saisonnière',
+        headline: 'Je m’occupe de votre location saisonnière, de sa préparation à l’accueil des voyageurs.',
         intro:
           'Chaque propriétaire a des attentes précises. J’adapte mes services à chaque propriété, de missions ciblées à la gérance intégrale à Sitges, Vilanova, Cubelles, Cunit, Segur et Calafell.',
         steps: [
@@ -729,8 +859,8 @@ export const SERVICES_I18N: Record<Language, ServicesPageContent> = {
       {
         id: 'alquiler-temporal',
         number: '2',
-        title: 'LOCATION TEMPORAIRE',
-        headline: 'La tranquillité d’une location temporaire parfaitement encadrée dès l’origine.',
+        title: 'Location temporaire',
+        headline: 'Un bail temporaire bien rédigé et une location suivie dès le premier jour.',
         intro:
           'La location temporaire obéit à des règles strictes. J’étudie chaque situation individuellement pour apporter un conseil personnalisé au propriétaire comme au locataire.',
         steps: [
@@ -762,8 +892,8 @@ export const SERVICES_I18N: Record<Language, ServicesPageContent> = {
       {
         id: 'alquiler-larga-duracion',
         number: '3',
-        title: 'LOCATION LONGUE DURÉE',
-        headline: 'La certitude de choisir le locataire idéal dès le premier instant.',
+        title: 'Location longue durée',
+        headline: 'Sélection du locataire, bail et accompagnement jusqu’à la remise des clés.',
         intro:
           'Une location résidentielle est un engagement important. Sélectionner rigoureusement chaque candidat et verrouiller la documentation protège votre patrimoine durablement.',
         steps: [
@@ -795,8 +925,8 @@ export const SERVICES_I18N: Record<Language, ServicesPageContent> = {
       {
         id: 'venta-de-propiedades',
         number: '4',
-        title: 'VENTE DE PROPRIÉTÉS',
-        headline: 'La sérénité de vendre votre propriété avec une stratégie commerciale claire et valorisante.',
+        title: 'Vente de logements',
+        headline: 'Une estimation technique et une stratégie de vente pensée pour votre logement.',
         intro:
           'Avant toute mise sur le marché, je réalise une estimation technique pointue et élabore une stratégie sur mesure pour obtenir la meilleure valorisation.',
         steps: [
@@ -830,8 +960,8 @@ export const SERVICES_I18N: Record<Language, ServicesPageContent> = {
       {
         id: 'compra-de-vivienda',
         number: '5',
-        title: 'RECHERCHE SUR-MESURE & ACHAT',
-        headline: 'La sérénité de voir votre projet parfaitement compris et le bien idéal acquis.',
+        title: 'Chasseur immobilier : achat de logement',
+        headline: 'Je recherche, j’analyse et je négocie votre futur logement pour vous, du premier échange jusqu’au notaire.',
         intro:
           'Chaque acquisition est une aventure singulière. J’écoute vos priorités, recherche les biens pertinents, audite chaque situation juridique et vous accompagne sur toute la Costa Dorada et le Garraf.',
         steps: [
@@ -862,8 +992,8 @@ export const SERVICES_I18N: Record<Language, ServicesPageContent> = {
       {
         id: 'reubicacion-espana',
         number: '6',
-        title: 'RELOCATION & INSTALLATION EN ESPAGNE',
-        headline: 'La tranquillité d’amorcer une nouvelle vie en étant guidé par une professionnelle de confiance.',
+        title: 'Relocation en Espagne',
+        headline: 'Logement, démarches et premiers pas pour vous installer sur la Costa Dorada et la Costa del Garraf.',
         intro:
           'S’installer dans un nouveau pays dépasse largement la simple recherche de murs. Je vous guide avant, pendant et après votre arrivée pour une transition douce et sans embûches.',
         steps: [
@@ -892,24 +1022,63 @@ export const SERVICES_I18N: Record<Language, ServicesPageContent> = {
         consultationType: 'general',
       },
     ],
+    expertServices: [
+      {
+        id: 'informes-periciales',
+        number: '7',
+        title: 'Rapports d’expertise immobilière',
+        headline: 'Évaluations de logements pour successions, divorces, partages entre copropriétaires et procédures judiciaires.',
+        intro:
+          'Lorsqu’il faut connaître la valeur d’un logement et la consigner par écrit, un rapport clair et bien argumenté fait la différence. Titulaire de la qualification espagnole « Perito Judicial Inmobiliario », je réalise des rapports d’évaluation pour les particuliers et leurs avocats, y compris en tant qu’experte de partie dans une procédure judiciaire.',
+        steps: [
+          {
+            step: '01',
+            title: 'Étude de la mission',
+            desc: 'J’écoute votre situation ou celle de votre avocat, j’examine les documents du bien (acte de propriété, extrait du registre foncier, cadastre) et je vous explique ce que contiendra le rapport.',
+          },
+          {
+            step: '02',
+            title: 'Visite du bien',
+            desc: 'J’inspecte le bien, je vérifie son état et sa situation urbanistique, et je prends les mesures et photos nécessaires.',
+          },
+          {
+            step: '03',
+            title: 'Rédaction du rapport',
+            desc: 'J’évalue le bien selon des méthodes reconnues et je rédige un rapport clair et argumenté, avec ses conclusions.',
+          },
+          {
+            step: '04',
+            title: 'Confirmation du rapport à l’audience',
+            desc: 'Si la procédure l’exige, je comparais devant le tribunal en tant qu’experte de partie pour étayer l’évaluation et répondre à toute question à son sujet.',
+          },
+        ],
+        ctaText: 'Demander un devis',
+        consultationType: 'general',
+      },
+    ],
   },
   zh: {
     headerEyebrow: '服务',
-    headerTitle: '在您房产计划的每一个阶段，提供个性化的陪伴。',
+    headerTitle: '黄金海岸与加拉夫海岸的房地产服务',
+    seoTitle: '黄金海岸与加拉夫海岸房地产服务 | Golden Coast',
+    seoDescription:
+      '在西班牙黄金海岸与加拉夫海岸提供度假出租、短期出租与长期出租管理、房产出售、专属购房买手、移居西班牙及房地产估价报告服务，由具备西班牙房地产经纪人（API）资格的顾问亲自负责。',
+    titlesAsHeadings: true,
+    expertSectionEyebrow: '需要了解一套房子值多少钱吗？',
     ownerSectionEyebrow: '您有房产吗？',
     buyerSectionEyebrow: '您在找房吗？',
     howCanIHelp: '我能为您做些什么？',
-    bottomEyebrow: '专业资格与房产专长',
-    bottomTitle: '不确定哪种管理方式最适合您的房子？',
-    bottomSubtitle: '我会分析您的房产和目标，为您设计量身定制的房产方案。',
+    bottomEyebrow: '告诉我您的情况',
+    bottomTitle: '不确定需要哪项服务？',
+    bottomSubtitle: '我会了解您的情况和目标，为您推荐最合适的服务。',
     bottomBtnConsult: '咨询我的房产',
     bottomBtnContact: '前往联系表单',
     ownerServices: [
       {
         id: 'alquiler-vacacional',
         number: '1',
-        title: '度假出租',
-        headline: '把度假出租交给可靠的人管理，让您安心。',
+        title: '度假出租管理',
+        headline: '从房屋准备到接待房客，由我为您打理度假出租。',
         intro:
           '每位业主的需求都不同。因此，我会根据每套房子调整服务，在锡切斯（Sitges）、维拉诺瓦（Vilanova i la Geltrú）、库贝列斯（Cubelles）、库尼特（Cunit）、塞古尔（Segur de Calafell）和卡拉费尔（Calafell），提供从单项服务到度假出租全面管理的各种选择。',
         steps: [
@@ -942,7 +1111,7 @@ export const SERVICES_I18N: Record<Language, ServicesPageContent> = {
         id: 'alquiler-temporal',
         number: '2',
         title: '短期出租',
-        headline: '从一开始就管理得当的短期出租，让您安心。',
+        headline: '一份严谨的短期租约，从第一天起就管理得当。',
         intro:
           '每一次短期出租都对应着不同的需求。因此，我会逐一研究每个情况，为业主和房子提供量身定制的建议。',
         steps: [
@@ -975,7 +1144,7 @@ export const SERVICES_I18N: Record<Language, ServicesPageContent> = {
         id: 'alquiler-larga-duracion',
         number: '3',
         title: '长期出租',
-        headline: '从一开始就选对租客，让您安心。',
+        headline: '筛选租客、签订合同，并陪伴您直到交钥匙。',
         intro:
           '长期出租是一个重要的决定。选对租客、认真审查每一位申请人、把所有文件准备妥当，是从第一天起保护您房子的最好方式。',
         steps: [
@@ -1008,7 +1177,7 @@ export const SERVICES_I18N: Record<Language, ServicesPageContent> = {
         id: 'venta-de-propiedades',
         number: '4',
         title: '房产出售',
-        headline: '用清晰的策略出售您的房产，让您安心。',
+        headline: '专业估价，加上为您的房子量身制定的出售策略。',
         intro:
           '每套房子都不一样。因此，在挂牌之前，我会先进行技术估价，并设计个性化的策略，争取最好的出售结果。',
         steps: [
@@ -1042,8 +1211,8 @@ export const SERVICES_I18N: Record<Language, ServicesPageContent> = {
       {
         id: 'compra-de-vivienda',
         number: '5',
-        title: '个性化购房服务',
-        headline: '理解您的计划，找到合适的房子，让您安心。',
+        title: '专属购房买手（Personal Shopper）',
+        headline: '从第一次沟通到公证签约，我为您寻找、分析并谈判合适的房子。',
         intro:
           '每一次购房都不一样。我会先倾听您需要什么、目标是什么。在此基础上进行个性化搜寻，分析每一个机会，并在黄金海岸（Costa Dorada）和加拉夫（Garraf）全程陪伴您。',
         steps: [
@@ -1074,8 +1243,8 @@ export const SERVICES_I18N: Record<Language, ServicesPageContent> = {
       {
         id: 'reubicacion-espana',
         number: '6',
-        title: '移居西班牙',
-        headline: '在合适的陪伴下开启新的人生阶段，让您安心。',
+        title: '移居西班牙（Relocation）',
+        headline: '住房、手续与安顿，助您在黄金海岸与加拉夫海岸开始新生活。',
         intro:
           '搬到另一个国家，远不只是找到一套房子。在您来到西班牙之前、期间和之后，我都会陪伴您，让整个过程简单顺利、没有意外。',
         steps: [
@@ -1101,6 +1270,40 @@ export const SERVICES_I18N: Record<Language, ServicesPageContent> = {
           },
         ],
         ctaText: '申请咨询',
+        consultationType: 'general',
+      },
+    ],
+    expertServices: [
+      {
+        id: 'informes-periciales',
+        number: '7',
+        title: '房地产估价报告',
+        headline: '为继承、离婚、共有人分割及诉讼程序提供房产估价。',
+        intro:
+          '当需要明确一套房子的价值并以书面形式呈现时，一份清晰、论证充分的报告至关重要。我具备西班牙“Perito Judicial Inmobiliario”房地产鉴定资格，为个人及其律师出具房产估价报告，也可在诉讼中作为一方当事人委托的估价人。',
+        steps: [
+          {
+            step: '01',
+            title: '了解委托',
+            desc: '我会听取您或您律师介绍的情况，审阅房产文件（产权契约、产权登记摘要、地籍资料），并说明报告将包含哪些内容。',
+          },
+          {
+            step: '02',
+            title: '实地查看',
+            desc: '我会实地查看房产，核实其状况和城市规划情况，并进行必要的测量和拍照。',
+          },
+          {
+            step: '03',
+            title: '撰写报告',
+            desc: '我采用公认的估价方法评估房产，撰写条理清晰、论证充分的报告，并给出结论。',
+          },
+          {
+            step: '04',
+            title: '出庭确认报告',
+            desc: '如诉讼程序需要，我将作为一方当事人委托的估价人出庭，说明估价依据，并回答有关估价的任何问题。',
+          },
+        ],
+        ctaText: '索取报价',
         consultationType: 'general',
       },
     ],

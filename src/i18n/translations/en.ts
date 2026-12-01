@@ -14,6 +14,7 @@ export const en: Translations = {
   },
   hero: {
     eyebrow: 'PROPERTY ADVISORY · COSTA DORADA & GARRAF',
+    headline: 'Personalised real estate advisory on the Costa Dorada and the Costa del Garraf',
     title: 'The peace of mind of trusted advisory.',
     narrative:
       'Golden Coast guides property owners, buyers, and international investors with bespoke real estate advisory rooted in trust, local expertise, and a relationship that endures long after the keys are handed over.',
@@ -29,7 +30,7 @@ export const en: Translations = {
   },
   homeServices: {
     eyebrow: 'SERVICES · GENERAL OVERVIEW',
-    title: 'Tailored solutions for every chapter of your property journey.',
+    title: 'Buying, selling and renting homes with personalised advice.',
     subtitle:
       'I assist homeowners looking to sell or monetize their property, buyers searching for their ideal Mediterranean home, and families planning their relocation to the Catalan coast.',
     s1Title: 'Property Sales',
@@ -38,10 +39,12 @@ export const en: Translations = {
     s2Desc: 'Attentive management to maximize yields while consistently safeguarding the integrity and value of your home.',
     s3Title: 'Long-Term Leases',
     s3Desc: 'Bespoke tenancy agreements drafted by a LAU specialist and meticulous tenant solvency assessments.',
-    s4Title: 'Personal Shopper',
+    s4Title: 'Buyer’s agent (personal shopper)',
     s4Desc: 'Exclusive buyer representation, exhaustive market screening, off-market access, and expert price negotiation.',
     s5Title: 'Relocation to Spain',
     s5Desc: 'Comprehensive relocation support for international families and expats moving to Costa Dorada and Garraf.',
+    s6Title: 'Property valuation reports',
+    s6Desc: 'Valuations for inheritances, divorces, co-owner disputes and court proceedings, as the valuer instructed by one of the parties.',
     footerNote: 'Detailed workflows, stages, and full advisory service scopes',
     viewAll: 'Explore all services in detail',
   },
@@ -157,7 +160,7 @@ export const en: Translations = {
     ],
   },
   footer: {
-    col1Desc: 'Bespoke real estate advisory grounded in genuine trust, forensic territorial knowledge, and continuous guidance that extends well beyond the notary signature.',
+    col1Desc: 'Bespoke real estate advisory grounded in genuine trust, in-depth local knowledge, and continuous guidance that extends well beyond the notary signature.',
     col2Title: 'Territory Coverage',
     col3ContactTitle: 'Direct Contact',
     col3Tel: 'Telephone & WhatsApp',

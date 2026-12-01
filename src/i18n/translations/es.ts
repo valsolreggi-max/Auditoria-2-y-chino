@@ -14,6 +14,7 @@ export const es: Translations = {
   },
   hero: {
     eyebrow: 'ASESORÍA INMOBILIARIA · COSTA DORADA & GARRAF',
+    headline: 'Asesoría inmobiliaria personalizada en la Costa Dorada y la Costa del Garraf',
     title: 'La tranquilidad de estar bien asesorado.',
     narrative:
       'Golden Coast acompaña a propietarios, compradores e inversores con un asesoramiento inmobiliario personalizado basado en la confianza, el conocimiento local y una relación que continúa mucho después de cada operación.',
@@ -29,7 +30,7 @@ export const es: Translations = {
   },
   homeServices: {
     eyebrow: 'SERVICIOS · RESUMEN GENERAL',
-    title: 'Soluciones a medida para cada etapa patrimonial.',
+    title: 'Compra, venta y alquiler de viviendas con asesoramiento personalizado.',
     subtitle:
       'Acompaño a propietarios que desean vender o rentabilizar su inmueble, a compradores en busca de un nuevo hogar y a quienes preparan su traslado al litoral catalán.',
     s1Title: 'Venta de viviendas',
@@ -38,10 +39,12 @@ export const es: Translations = {
     s2Desc: 'Gestión cuidada para maximizar rendimiento protegiendo en todo momento el valor de la vivienda.',
     s3Title: 'Alquiler de larga duración',
     s3Desc: 'Contratos redactados por especialista en LAU y análisis pericial de solvencia del inquilino.',
-    s4Title: 'Búsqueda personalizada',
+    s4Title: 'Personal shopper inmobiliario',
     s4Desc: 'Personal Shopper con representación exclusiva, filtro integral de mercado y negociación.',
     s5Title: 'Reubicación en España',
     s5Desc: 'Acompañamiento personalizado para familias y clientes internacionales que quieren instalarse en la Costa Dorada y el Garraf.',
+    s6Title: 'Informes periciales inmobiliarios',
+    s6Desc: 'Valoraciones de viviendas para herencias, divorcios, repartos entre propietarios y procedimientos judiciales, como perito de parte.',
     footerNote: 'Desarrollo detallado, etapas de trabajo y modalidades completas',
     viewAll: 'Ver todos los servicios en detalle',
   },

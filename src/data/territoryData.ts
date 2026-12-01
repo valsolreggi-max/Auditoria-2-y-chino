@@ -80,7 +80,7 @@ export const TERRITORY_I18N: Record<Language, TerritoryPageContent> = {
           'La comunidad internacional tiene además una presencia muy significativa, visible en la vida cotidiana, colegios internacionales y servicios de primer orden.',
           'Para quien busca vivir cerca del mar en un entorno vibrante, diverso y culturalmente estimulante, Sitges ofrece un estándar inigualable.',
         ],
-        idealPara: 'quienes buscan un estilo de vida mediterráneo, internacional y culturalmente activo, sin renunciar a la tranquilidad de zonas residenciales exclusivas.',
+        idealPara: 'quienes buscan un estilo de vida mediterráneo, internacional y culturalmente activo, sin renunciar a la tranquilidad de las zonas residenciales.',
       },
       {
         id: 'vilanova-i-la-geltru',
@@ -208,7 +208,7 @@ export const TERRITORY_I18N: Record<Language, TerritoryPageContent> = {
           'The international presence is prominent in everyday life, reflected in international schooling and first-rate services.',
           'For anyone looking to live by the sea in a vibrant, diverse and culturally stimulating setting, Sitges offers an unmatched quality of life.',
         ],
-        idealPara: 'those seeking a sophisticated, culturally vibrant Mediterranean lifestyle with access to prestigious, tranquil residential quarters.',
+        idealPara: 'those seeking a sophisticated, culturally vibrant Mediterranean lifestyle with access to tranquil residential quarters.',
       },
       {
         id: 'vilanova-i-la-geltru',
@@ -336,7 +336,7 @@ export const TERRITORY_I18N: Record<Language, TerritoryPageContent> = {
           'Internationale Schulen und erstklassige Infrastruktur machen Sitges zu einem begehrten Lebensmittelpunkt.',
           'Wer in Meeresnähe in einem lebendigen, vielfältigen und kulturell anregenden Umfeld leben möchte, findet in Sitges eine unvergleichliche Lebensqualität.',
         ],
-        idealPara: 'Liebhaber eines anspruchsvollen, kulturell pulsierenden Lebensstils, die exklusive und ruhige Wohnlagen schätzen.',
+        idealPara: 'Liebhaber eines anspruchsvollen, kulturell pulsierenden Lebensstils, die ruhige Wohnlagen schätzen.',
       },
       {
         id: 'vilanova-i-la-geltru',
@@ -384,7 +384,7 @@ export const TERRITORY_I18N: Record<Language, TerritoryPageContent> = {
           'Die ruhige Uferlinie lädt zu täglichen Spaziergängen ein, während das bergige Hinterland herrliche Wanderwege bereithält.',
           'Ausgezeichnete Balance für alle, die Meeresnähe, Ruhe und eine direkte Zuganbindung nach Barcelona schätzen.',
         ],
-        idealPara: 'hochwertige Zweitwohnsitze, Ruhesitz am Meer und Menschen, die den ruhigen Einklang mit der Natur suchen.',
+        idealPara: 'Zweitwohnsitze mit Qualität, Ruhesitz am Meer und Menschen, die den ruhigen Einklang mit der Natur suchen.',
       },
       {
         id: 'segur-de-calafell',
@@ -461,7 +461,7 @@ export const TERRITORY_I18N: Record<Language, TerritoryPageContent> = {
           'Une perle méditerranéenne où se côtoient une communauté internationale raffinée, des festivals culturels, une gastronomie réputée et une vie animée toute l’année.',
           'Célèbre pour son identité LGBTIQ+ chaleureuse et ouverte, qui forge son attractivité mondiale.',
           'Rues pittoresques, plages dorées, galeries d’art et restaurants renommés en font un lieu cosmopolite et intime à la fois.',
-          'Écoles internationales et infrastructures haut de gamme en font un lieu de vie d’exception.',
+          'Ses écoles internationales et ses infrastructures en font un lieu de vie très complet.',
           'Pour qui souhaite vivre près de la mer dans un environnement vivant, divers et culturellement stimulant, Sitges offre un niveau de vie incomparable.',
         ],
         idealPara: 'ceux qui recherchent un art de vivre méditerranéen élégant et culturellement stimulant, avec accès à des quartiers résidentiels paisibles.',
@@ -592,7 +592,7 @@ export const TERRITORY_I18N: Record<Language, TerritoryPageContent> = {
           '国际社群在这里也非常重要，体现在日常生活、国际学校和一流的服务之中。',
           '对于想要在活力充沛、多元而富有文化气息的环境中临海而居的人来说，锡切斯提供了无可比拟的生活品质。',
         ],
-        idealPara: '追求地中海、国际化且文化活跃的生活方式，同时又不想放弃高端住宅区宁静的人。',
+        idealPara: '追求地中海、国际化且文化活跃的生活方式，同时又不想放弃住宅区宁静环境的人。',
       },
       {
         id: 'vilanova-i-la-geltru',

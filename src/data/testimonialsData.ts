@@ -153,7 +153,7 @@ export const TESTIMONIALS_I18N: Record<Language, TestimonialsPageContent> = {
     directTestimonial: 'Direct client letter',
     bottomEyebrow: 'BESPOKE STEWARDSHIP',
     bottomTitle: 'The peace of mind of being in trusted hands',
-    bottomDesc: 'Every property decision deserves genuine empathy, forensic legal rigor, and sincere commitment before, during, and long after closing.',
+    bottomDesc: 'Every property decision deserves genuine empathy, rigorous legal grounding, and sincere commitment before, during, and long after closing.',
     bottomBtn: 'Speak with Valeria',
     stories: [
       {

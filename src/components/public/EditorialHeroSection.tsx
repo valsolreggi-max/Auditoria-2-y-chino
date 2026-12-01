@@ -24,12 +24,14 @@ export const EditorialHeroSection: React.FC<EditorialHeroSectionProps> = ({
     <section id="inicio" className="relative pt-28 sm:pt-36 pb-16 sm:pb-24 bg-[#F5F2EA] border-b border-[#E8E2D5]">
       <div className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-12">
         
-        {/* Eyebrow */}
-        <div className="mb-6">
-          <span className="text-[#D4AF37] text-xs font-sans font-semibold tracking-[0.22em] uppercase">
-            {hero.eyebrow}
-          </span>
-        </div>
+        {/* Eyebrow (solo si el idioma aún no tiene headline: entonces el H1 lleva servicio y zona) */}
+        {!hero.headline && (
+          <div className="mb-6">
+            <span className="text-[#D4AF37] text-xs font-sans font-semibold tracking-[0.22em] uppercase">
+              {hero.eyebrow}
+            </span>
+          </div>
+        )}
 
         {/* 2-Column Symmetrical Grid Layout with bottom-aligned CTA matching photo baseline */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-stretch">
@@ -37,9 +39,20 @@ export const EditorialHeroSection: React.FC<EditorialHeroSectionProps> = ({
           {/* Left Column: Typography, Narrative & Credentials, with CTAs pinned to the bottom */}
           <div className="lg:col-span-6 flex flex-col justify-between h-full space-y-8">
             <div className="space-y-6">
-              <h1 className="text-4xl sm:text-5xl lg:text-6xl font-serif text-[#24211D] leading-[1.12] tracking-tight">
-                {hero.title}
-              </h1>
+              {hero.headline ? (
+                <h1 className="font-serif text-[#24211D] tracking-tight">
+                  <span className="block text-3xl sm:text-4xl lg:text-5xl leading-[1.15]">
+                    {hero.headline}
+                  </span>
+                  <span className="block mt-4 text-xl sm:text-2xl lg:text-3xl italic [&:lang(zh)]:not-italic text-[#5C574E] leading-snug">
+                    {hero.title}
+                  </span>
+                </h1>
+              ) : (
+                <h1 className="text-4xl sm:text-5xl lg:text-6xl font-serif text-[#24211D] leading-[1.12] tracking-tight">
+                  {hero.title}
+                </h1>
+              )}
 
               <p className="text-base sm:text-lg text-[#4A463F] leading-relaxed font-sans font-normal">
                 {hero.narrative}

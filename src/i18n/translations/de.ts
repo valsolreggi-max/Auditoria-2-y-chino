@@ -14,6 +14,7 @@ export const de: Translations = {
   },
   hero: {
     eyebrow: 'PROPERTY ADVISORY · COSTA DORADA & GARRAF',
+    headline: 'Persönliche Immobilienberatung an der Costa Dorada und der Costa del Garraf',
     title: 'Die Gewissheit, bestens beraten zu sein.',
     narrative:
       'Golden Coast begleitet Eigentümer, Käufer und internationale Investoren mit einer maßgeschneiderten Immobilienberatung, die auf Vertrauen, fundierter Ortskenntnis und einer langfristigen Beziehung weit über den Notartermin hinaus basiert.',
@@ -29,7 +30,7 @@ export const de: Translations = {
   },
   homeServices: {
     eyebrow: 'LEISTUNGEN · GESAMTÜBERBLICK',
-    title: 'Maßgeschneiderte Lösungen für jede Phase Ihres Immobilienprojekts.',
+    title: 'Kauf, Verkauf und Vermietung von Immobilien mit persönlicher Beratung.',
     subtitle:
       'Ich begleite Eigentümer beim rentablen Verkauf oder bei der Vermietung, Käufer auf der Suche nach ihrem mediterranen Zuhause sowie Familien bei ihrem Umzug an die katalanische Küste.',
     s1Title: 'Immobilienverkauf',
@@ -42,6 +43,8 @@ export const de: Translations = {
     s4Desc: 'Exklusive Käufervertretung, umfassende Marktanalyse, Zugang zu Off-Market-Objekten und Verhandlungsführung.',
     s5Title: 'Relocation & Umzug nach Spanien',
     s5Desc: 'Persönliche Rundumbetreuung für internationale Familien und Expats, die sich an der Costa Dorada und im Garraf niederlassen möchten.',
+    s6Title: 'Wertgutachten für Immobilien',
+    s6Desc: 'Bewertungen für Erbschaften, Scheidungen, Aufteilungen unter Miteigentümern und Gerichtsverfahren – als Parteigutachterin.',
     footerNote: 'Detaillierte Leistungsbeschreibungen, Phasen und Betreuungsmodelle',
     viewAll: 'Alle Leistungen im Detail ansehen',
   },

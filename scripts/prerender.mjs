@@ -18,8 +18,8 @@ const LANG_CONFIG = {
     ogLocale: 'es_ES',
     hreflang: 'es',
     titles: {
-      '/': 'Asesoría Inmobiliaria Costa Dorada & Garraf | Golden Coast Property Advisory',
-      '/servicios': 'Servicios de Asesoría Inmobiliaria | Propietarios, Compradores y Relocation',
+      '/': 'Asesoría Inmobiliaria Personalizada en Costa Dorada y Costa del Garraf | Golden Coast',
+      '/servicios': 'Servicios Inmobiliarios en Costa Dorada y Costa del Garraf | Golden Coast',
       '/zonas': 'Zonas Costa Dorada & Garraf | Sitges, Vilanova, Cubelles, Cunit y Calafell',
       '/sobre-mi': 'Sobre Mí — Valeria Reggi | Agente de la Propiedad Inmobiliaria (API)',
       '/testimonios': 'Testimonios & Casos de Éxito | Golden Coast Property Advisory',
@@ -29,7 +29,7 @@ const LANG_CONFIG = {
     },
     descriptions: {
       '/': 'Asesoría inmobiliaria boutique en Costa Dorada y Garraf por Valeria Reggi, API diplomada y Perito Judicial Inmobiliario. Acompañamiento honesto e integral en compraventa, inversión y relocation.',
-      '/servicios': 'Servicios inmobiliarios de alto nivel en Costa Dorada y Garraf: acompañamiento a propietarios, compradores e inversores con el asesoramiento inmobiliario de una API diplomada.',
+      '/servicios': 'Alquiler turístico, temporal y de larga duración, venta de viviendas, personal shopper inmobiliario, reubicación e informes periciales inmobiliarios en la Costa Dorada y la Costa del Garraf, con una API diplomada.',
       '/zonas': 'Guía inmobiliaria de la Costa Dorada y el Garraf: Sitges, Vilanova i la Geltrú, Cubelles, Cunit, Segur de Calafell y Calafell. Estilo de vida, conectividad y asesoramiento local.',
       '/sobre-mi': 'Conozca la trayectoria de Valeria Reggi: perito judicial inmobiliario, API diplomada y especialista en LAU con más de 6 años acompañando a familias e inversores en la Costa Dorada y Garraf.',
       '/testimonios': 'Experiencias reales de compradores, vendedores e inversores nacionales e internacionales acompañados por Valeria Reggi en la Costa Dorada y Garraf.',
@@ -43,8 +43,8 @@ const LANG_CONFIG = {
     ogLocale: 'en_GB',
     hreflang: 'en',
     titles: {
-      '/': 'Golden Coast Property Advisory | Costa Dorada & Garraf Real Estate Advisory',
-      '/servicios': 'Boutique Real Estate Services | Property Sales, Buyers & Relocation in Spain',
+      '/': 'Personalised Real Estate Advisory on the Costa Dorada & Costa del Garraf | Golden Coast',
+      '/servicios': 'Real Estate Services on the Costa Dorada & Costa del Garraf | Golden Coast',
       '/zonas': 'Costa Dorada & Garraf Areas | Sitges, Vilanova, Cubelles, Cunit & Calafell',
       '/sobre-mi': 'About Valeria Reggi | Qualified Real Estate Agent (API) & Perito Judicial Inmobiliario',
       '/testimonios': 'Client Stories & Success Cases | Golden Coast Property Advisory',
@@ -54,7 +54,7 @@ const LANG_CONFIG = {
     },
     descriptions: {
       '/': 'Boutique real estate advisory in Costa Dorada and Garraf by Valeria Reggi, qualified estate agent (API) and Perito Judicial Inmobiliario. Tailored guidance for property purchase, sales and relocation.',
-      '/servicios': 'High-end real estate advisory services: exclusive buyer representation, property sales and seamless relocation, with personal property advice in Catalonia.',
+      '/servicios': 'Holiday, seasonal and long-term rental management, home sales, buyer’s agent services, relocation and property valuation reports on the Costa Dorada and the Costa del Garraf, by a qualified estate agent (API).',
       '/zonas': 'Coastal guide to Garraf & Costa Dorada: Sitges, Vilanova i la Geltrú, Cubelles, Cunit and Calafell. Mediterranean lifestyle and prime residential opportunities.',
       '/sobre-mi': 'Meet Valeria Reggi: qualified Spanish real estate agent (API), holder of the Spanish “Perito Judicial Inmobiliario” qualification (real estate expert) and rental law specialist serving international clients for over 6 years.',
       '/testimonios': 'Real testimonials from international buyers, sellers, and expatriate families who trusted Valeria Reggi for their real estate journey in Spain.',
@@ -68,8 +68,8 @@ const LANG_CONFIG = {
     ogLocale: 'de_DE',
     hreflang: 'de',
     titles: {
-      '/': 'Golden Coast Property Advisory | Immobilienberatung Costa Dorada & Garraf',
-      '/servicios': 'Exklusive Immobiliendienstleistungen | Verkauf, Suchmandat & Relocation',
+      '/': 'Persönliche Immobilienberatung an der Costa Dorada & Costa del Garraf | Golden Coast',
+      '/servicios': 'Immobilienleistungen an der Costa Dorada & Costa del Garraf | Golden Coast',
       '/zonas': 'Regionen Costa Dorada & Garraf | Sitges, Vilanova, Cubelles, Cunit & Calafell',
       '/sobre-mi': 'Über Valeria Reggi | Diplomierte Maklerin (API) & Perito Judicial Inmobiliario',
       '/testimonios': 'Kundenerfahrungen & Erfolgsgeschichten | Golden Coast Property Advisory',
@@ -79,7 +79,7 @@ const LANG_CONFIG = {
     },
     descriptions: {
       '/': 'Boutique-Immobilienberatung an der Costa Dorada und im Garraf durch Valeria Reggi, diplomierte Maklerin (API), spanische Qualifikation „Perito Judicial Inmobiliario“.',
-      '/servicios': 'Maßgeschneiderte Immobiliendienstleistungen: exklusive Käufervertretung, werthaltiger Verkauf und Relocation, mit persönlicher Immobilienberatung in Spanien.',
+      '/servicios': 'Betreuung von Ferien-, Saison- und Langzeitvermietung, Immobilienverkauf, Personal Shopper für Käufer, Relocation und Wertgutachten an der Costa Dorada und der Costa del Garraf – durch eine diplomierte Immobilienmaklerin (API).',
       '/zonas': 'Entdecken Sie die Küstenorte zwischen Garraf und Costa Dorada: Sitges, Vilanova, Cubelles, Cunit und Calafell. Mediterranes Lebensgefühl und Wohnwerte.',
       '/sobre-mi': 'Lernen Sie Valeria Reggi kennen: Immobilienexpertin, API-Maklerin mit der spanischen Qualifikation „Perito Judicial Inmobiliario“, mit über 6 Jahren Erfahrung.',
       '/testimonios': 'Authentische Erfahrungsberichte internationaler Käufer, Eigentümer und Investoren, die Valeria Reggi an der Costa Dorada vertraut haben.',
@@ -93,8 +93,8 @@ const LANG_CONFIG = {
     ogLocale: 'fr_FR',
     hreflang: 'fr',
     titles: {
-      '/': 'Golden Coast Property Advisory | Conseil Immobilier Costa Dorada & Garraf',
-      '/servicios': 'Services Immobiliers Sur Mesure | Vente, Chasseur Immobilier & Relocation',
+      '/': 'Conseil Immobilier Personnalisé sur la Costa Dorada & Costa del Garraf | Golden Coast',
+      '/servicios': 'Services Immobiliers sur la Costa Dorada & Costa del Garraf | Golden Coast',
       '/zonas': 'Régions Costa Dorada & Garraf | Sitges, Vilanova, Cubelles, Cunit & Calafell',
       '/sobre-mi': 'À Propos de Valeria Reggi | Agente immobilière diplômée (API) & Perito Judicial Inmobiliario',
       '/testimonios': 'Témoignages & Retours d’Expérience | Golden Coast Property Advisory',
@@ -104,7 +104,7 @@ const LANG_CONFIG = {
     },
     descriptions: {
       '/': 'Conseil immobilier boutique sur la Costa Dorada et le Garraf par Valeria Reggi, agente immobilière diplômée (API), qualification espagnole « Perito Judicial Inmobiliario ».',
-      '/servicios': 'Services immobiliers haut de gamme : représentation exclusive d’acquéreurs, vente valorisée et accompagnement à la réinstallation en Espagne.',
+      '/servicios': 'Gestion de location saisonnière, temporaire et longue durée, vente de logements, chasseur immobilier, relocation et rapports d’expertise immobilière sur la Costa Dorada et la Costa del Garraf, par une agente immobilière diplômée (API).',
       '/zonas': 'Guide de la côte entre le Garraf et la Costa Dorada : Sitges, Vilanova i la Geltrú, Cubelles, Cunit et Calafell. Douceur de vivre méditerranéenne.',
       '/sobre-mi': 'Découvrez le parcours de Valeria Reggi : spécialiste du droit locatif, agente API, qualification espagnole « Perito Judicial Inmobiliario », depuis plus de 6 ans.',
       '/testimonios': 'Témoignages réels de propriétaires et d’acheteurs internationaux accompagnés en toute sérénité par Valeria Reggi en Catalogne.',
@@ -118,8 +118,8 @@ const LANG_CONFIG = {
     ogLocale: 'zh_CN',
     hreflang: 'zh-Hans',
     titles: {
-      '/': 'Golden Coast 黄金海岸房产咨询 | 西班牙加拉夫与黄金海岸精品置业顾问',
-      '/servicios': '专业置业顾问服务 | 西班牙住宅出售、专属买手与移居全案规划',
+      '/': '黄金海岸与加拉夫海岸个性化房地产咨询 | Golden Coast',
+      '/servicios': '黄金海岸与加拉夫海岸房地产服务 | Golden Coast',
       '/zonas': '加拉夫与黄金海岸区域指南 | 锡切斯、维拉诺瓦、库尼特与卡拉费尔',
       '/sobre-mi': '关于创始人 Valeria Reggi | 房地产经纪人 (API) 与 Perito Judicial Inmobiliario',
       '/testimonios': '客户真实口碑与案例 | Golden Coast Property Advisory',
@@ -129,7 +129,7 @@ const LANG_CONFIG = {
     },
     descriptions: {
       '/': '加拉夫海滨与黄金海岸精品房地产咨询，由具备西班牙房地产经纪人（API）资格、持有西班牙“Perito Judicial Inmobiliario”房地产鉴定资格的 Valeria Reggi 主理，为您提供客观、独立且高度私密的海外置业与资产伴护。',
-      '/servicios': '全权代表买方利益的专属房产买手（Personal Shopper）、住宅出售、中短期与度假租赁托管及西班牙移居落地（Relocation）全案规划。',
+      '/servicios': '在西班牙黄金海岸与加拉夫海岸提供度假出租、短期出租与长期出租管理、房产出售、专属购房买手、移居西班牙及房地产估价报告服务，由具备西班牙房地产经纪人（API）资格的顾问亲自负责。',
       '/zonas': '深度解析加拉夫与黄金海岸精选宜居小镇：锡切斯（Sitges）、维拉诺瓦、库贝列斯、库尼特与卡拉费尔，涵盖国际学校、交通通勤与地中海生活方式。',
       '/sobre-mi': '了解 Valeria Reggi 的专业历程：在西班牙房地产行业积累逾6年经验，专精城市租赁法（LAU），始终以严谨态度对待每一位客户的房产。',
       '/testimonios': '聆听海内外客户的真实评价：从跨国购房到多年持续的房产托管，见证经得起时间检验的信任。',

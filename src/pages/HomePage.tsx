@@ -14,11 +14,11 @@ export const HomePage: React.FC = () => {
   const { language } = useLanguage();
 
   const titles: Record<string, string> = {
-    es: 'Asesoría Inmobiliaria Costa Dorada & Garraf | Golden Coast Property Advisory',
-    en: 'Costa Dorada & Garraf Real Estate Advisory | Golden Coast Property Advisory',
-    de: 'Immobilienberatung Costa Dorada & Garraf | Golden Coast Property Advisory',
-    fr: 'Conseil Immobilier Costa Dorada & Garraf | Golden Coast Property Advisory',
-    zh: '西班牙加拉夫与黄金海岸房产咨询 | Golden Coast Property Advisory',
+    es: 'Asesoría Inmobiliaria Personalizada en Costa Dorada y Costa del Garraf | Golden Coast',
+    en: 'Personalised Real Estate Advisory on the Costa Dorada & Costa del Garraf | Golden Coast',
+    de: 'Persönliche Immobilienberatung an der Costa Dorada & Costa del Garraf | Golden Coast',
+    fr: 'Conseil Immobilier Personnalisé sur la Costa Dorada & Costa del Garraf | Golden Coast',
+    zh: '黄金海岸与加拉夫海岸个性化房地产咨询 | Golden Coast',
   };
 
   const descriptions: Record<string, string> = {

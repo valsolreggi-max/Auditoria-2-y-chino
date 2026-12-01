@@ -21,6 +21,8 @@ export interface NavTranslations {
 
 export interface HeroTranslations {
   eyebrow: string;
+  /** Línea principal del H1 (servicio y zona). Si falta, se muestra el formato anterior. */
+  headline?: string;
   title: string;
   narrative: string;
   credentialsTitle: string;
@@ -48,6 +50,9 @@ export interface HomeServicesTranslations {
   s4Desc: string;
   s5Title: string;
   s5Desc: string;
+  /** Sexto servicio (informes periciales), opcional por idioma. */
+  s6Title?: string;
+  s6Desc?: string;
   footerNote: string;
   viewAll: string;
 }
