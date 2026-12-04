@@ -40,14 +40,14 @@ export const EditorialHeroSection: React.FC<EditorialHeroSectionProps> = ({
           <div className="lg:col-span-6 flex flex-col justify-between h-full space-y-8">
             <div className="space-y-6">
               {hero.headline ? (
-                <h1 className="font-serif text-[#24211D] tracking-tight">
-                  <span className="block text-3xl sm:text-4xl lg:text-5xl leading-[1.15]">
+                <div>
+                  <h1 className="font-serif text-[#24211D] tracking-tight text-3xl sm:text-4xl lg:text-5xl leading-[1.15]">
                     {hero.headline}
-                  </span>
-                  <span className="block mt-4 text-xl sm:text-2xl lg:text-3xl italic [&:lang(zh)]:not-italic text-[#5C574E] leading-snug">
+                  </h1>
+                  <p className="font-serif tracking-tight mt-4 text-xl sm:text-2xl lg:text-3xl italic [&:lang(zh)]:not-italic text-[#5C574E] leading-snug">
                     {hero.title}
-                  </span>
-                </h1>
+                  </p>
+                </div>
               ) : (
                 <h1 className="text-4xl sm:text-5xl lg:text-6xl font-serif text-[#24211D] leading-[1.12] tracking-tight">
                   {hero.title}
