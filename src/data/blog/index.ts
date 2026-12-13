@@ -3,6 +3,13 @@ import type { BlogPost } from './types';
 import photoInquilinaBalcon from '../../assets/images/inquilina_balcon_notificacion.webp';
 import photoCasaInteriorCocina from '../../assets/images/casa_interior_cocina_1786745865467.webp';
 import photoParejaJoven from '../../assets/images/pareja_joven_primera_vivienda.webp';
+import photoParejaEuropea from '../../assets/images/pareja_europea_compra_espana.webp';
+
+import { es as post4Es } from './posts/comprar-casa-espana-europeo/es';
+import { en as post4En } from './posts/comprar-casa-espana-europeo/en';
+import { de as post4De } from './posts/comprar-casa-espana-europeo/de';
+import { fr as post4Fr } from './posts/comprar-casa-espana-europeo/fr';
+import { zh as post4Zh } from './posts/comprar-casa-espana-europeo/zh';
 
 import { es as post3Es } from './posts/comprar-primera-vivienda-joven/es';
 import { en as post3En } from './posts/comprar-primera-vivienda-joven/en';
@@ -30,6 +37,20 @@ export type { BlogPost, BlogPostContent, BlogBlock, BlogSource } from './types';
  * por idioma y añadirlo al principio de esta lista.
  */
 export const BLOG_POSTS: BlogPost[] = [
+  {
+    id: 'comprar-casa-espana-europeo',
+    datePublished: '2026-12-13',
+    dateModified: '2026-12-13',
+    image: photoParejaEuropea,
+    imageAlt: {
+      es: 'Pareja revisando en casa la información de una vivienda, con un portátil y documentos sobre la mesa',
+      en: 'Couple at home going through information about a property, with a laptop and documents on the table',
+      de: 'Paar prüft zu Hause Unterlagen zu einer Immobilie, mit Laptop und Dokumenten auf dem Tisch',
+      fr: 'Couple qui étudie chez lui les informations sur un logement, avec un ordinateur portable et des documents sur la table',
+      zh: '一对夫妇在家中查看房产资料，桌上放着笔记本电脑和文件',
+    },
+    content: { es: post4Es, en: post4En, de: post4De, fr: post4Fr, zh: post4Zh },
+  },
   {
     id: 'comprar-primera-vivienda-joven',
     datePublished: '2026-11-30',
