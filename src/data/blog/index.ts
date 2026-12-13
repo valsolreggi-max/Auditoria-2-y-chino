@@ -154,10 +154,10 @@ export const BLOG_UI: Record<
     eyebrow: 'Blog',
     indexTitle: 'Buying, selling and renting with insight',
     indexSubtitle:
-      'Practical guides on the Costa Dorada and Garraf from a holder of the Spanish “Perito Judicial Inmobiliario” qualification (real estate expert), always based on official sources.',
+      'Practical guides on the Costa Dorada and Garraf from a qualified estate agent and property valuation expert (Perito Judicial Inmobiliario), always based on official sources.',
     seoTitle: 'Spain Property Blog: Costa Dorada & Garraf | Golden Coast Property Advisory',
     seoDescription:
-      'Practical guides to buying, selling and renting property on the Costa Dorada and Garraf, written by a holder of the Spanish “Perito Judicial Inmobiliario” qualification (real estate expert) and based on official sources.',
+      'Practical guides to buying, selling and renting property on the Costa Dorada and Garraf, written by a qualified estate agent and property valuation expert (Perito Judicial Inmobiliario) and based on official sources.',
     readMore: 'Read the article',
     backToBlog: 'Back to the blog',
     by: 'By',
@@ -167,10 +167,10 @@ export const BLOG_UI: Record<
     eyebrow: 'Blog',
     indexTitle: 'Kaufen, verkaufen und vermieten mit Sachverstand',
     indexSubtitle:
-      'Praxisnahe Ratgeber von einer Maklerin mit der spanischen Qualifikation „Perito Judicial Inmobiliario“ zur Costa Dorada und zum Garraf – stets auf Basis offizieller Quellen.',
+      'Praxisnahe Ratgeber von einer Maklerin und Expertin für Immobilienbewertung (Perito Judicial Inmobiliario) zur Costa Dorada und zum Garraf – stets auf Basis offizieller Quellen.',
     seoTitle: 'Immobilien-Blog Costa Dorada & Garraf | Golden Coast Property Advisory',
     seoDescription:
-      'Praxisnahe Ratgeber zu Kauf, Verkauf und Vermietung von Immobilien an der Costa Dorada und im Garraf – von einer Maklerin mit der spanischen Qualifikation „Perito Judicial Inmobiliario“, auf Basis offizieller Quellen.',
+      'Praxisnahe Ratgeber zu Kauf, Verkauf und Vermietung von Immobilien an der Costa Dorada und im Garraf – von einer Maklerin und Expertin für Immobilienbewertung (Perito Judicial Inmobiliario), auf Basis offizieller Quellen.',
     readMore: 'Artikel lesen',
     backToBlog: 'Zurück zum Blog',
     by: 'Von',
@@ -180,10 +180,10 @@ export const BLOG_UI: Record<
     eyebrow: 'Blog',
     indexTitle: 'Acheter, vendre et louer en connaissance de cause',
     indexSubtitle:
-      'Des guides pratiques sur la Costa Dorada et le Garraf, rédigés par une titulaire de la qualification espagnole « Perito Judicial Inmobiliario » et fondés sur des sources officielles.',
+      'Des guides pratiques sur la Costa Dorada et le Garraf, rédigés par une experte en évaluation immobilière (Perito Judicial Inmobiliario) et fondés sur des sources officielles.',
     seoTitle: 'Blog Immobilier Costa Dorada & Garraf | Golden Coast Property Advisory',
     seoDescription:
-      'Guides pratiques sur l’achat, la vente et la location immobilière sur la Costa Dorada et le Garraf, rédigés par une titulaire de la qualification espagnole « Perito Judicial Inmobiliario » et fondés sur des sources officielles.',
+      'Guides pratiques sur l’achat, la vente et la location immobilière sur la Costa Dorada et le Garraf, rédigés par une experte en évaluation immobilière (Perito Judicial Inmobiliario) et fondés sur des sources officielles.',
     readMore: 'Lire l’article',
     backToBlog: 'Retour au blog',
     by: 'Par',

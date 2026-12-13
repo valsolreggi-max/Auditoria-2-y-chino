@@ -9,7 +9,7 @@ export const zh: BlogPostContent = {
     '具备西班牙房地产经纪人（API）资格的顾问讲解外国人在西班牙买房的步骤：房贷、NIE、银行账户、定金合同、公证和税费。',
   excerpt:
     '房贷、NIE、西班牙银行账户、定金合同、公证和税费：外国买家在加泰罗尼亚买房应按什么顺序办理，才能避免意外。',
-  authorRole: '具备西班牙房地产经纪人（API）资格，持有西班牙“Perito Judicial Inmobiliario”房地产鉴定资格',
+  authorRole: '具备西班牙房地产经纪人（API）资格，房地产估值专家（Perito Judicial Inmobiliario）',
   readingTime: '阅读约 11 分钟',
   updatedLabel: '更新于 2026 年 12 月',
   blocks: [

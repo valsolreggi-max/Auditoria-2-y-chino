@@ -16,20 +16,20 @@ export const SobreMiPage: React.FC = () => {
       description: 'Conozca la trayectoria de Valeria Reggi: perito judicial inmobiliario, API diplomada y especialista en LAU con más de 6 años acompañando a familias e inversores en la Costa Dorada y Garraf.',
     },
     en: {
-      title: 'About Me — Valeria Reggi | Qualified Real Estate Agent (API) & Perito Judicial Inmobiliario',
-      description: 'Discover Valeria Reggi: Qualified estate agent (API), holder of the Spanish “Perito Judicial Inmobiliario” qualification (real estate expert) and urban leasing specialist guiding buyers and investors across Costa Dorada and Garraf.',
+      title: 'About Me — Valeria Reggi | Qualified Estate Agent (API) & Property Valuation Expert',
+      description: 'Discover Valeria Reggi: Qualified estate agent (API), property valuation expert (Perito Judicial Inmobiliario) and urban leasing specialist guiding buyers and investors across Costa Dorada and Garraf.',
     },
     de: {
-      title: 'Über Mich — Valeria Reggi | Diplomierte Immobilienmaklerin (API) & Perito Judicial Inmobiliario',
-      description: 'Lernen Sie Valeria Reggi kennen: Diplomierte Maklerin (API) mit der spanischen Qualifikation „Perito Judicial Inmobiliario“, mit über 6 Jahren Erfahrung an der Costa Dorada und im Garraf.',
+      title: 'Über Mich — Valeria Reggi | Diplomierte Immobilienmaklerin (API) & Expertin für Immobilienbewertung',
+      description: 'Lernen Sie Valeria Reggi kennen: Diplomierte Maklerin (API) und Expertin für Immobilienbewertung (Perito Judicial Inmobiliario), mit über 6 Jahren Erfahrung an der Costa Dorada und im Garraf.',
     },
     fr: {
-      title: 'À Propos — Valeria Reggi | Agente Immobilière Diplômée (API) & Perito Judicial Inmobiliario',
-      description: 'Découvrez le parcours de Valeria Reggi : agente immobilière diplômée (API), titulaire de la qualification espagnole « Perito Judicial Inmobiliario » et spécialiste des baux urbains sur la Costa Dorada et le Garraf.',
+      title: 'À Propos — Valeria Reggi | Agente Immobilière Diplômée (API) & Experte en Évaluation Immobilière',
+      description: 'Découvrez le parcours de Valeria Reggi : agente immobilière diplômée (API), experte en évaluation immobilière (Perito Judicial Inmobiliario) et spécialiste des baux urbains sur la Costa Dorada et le Garraf.',
     },
     zh: {
-      title: '关于我 — Valeria Reggi | 房地产经纪人 (API) 与 Perito Judicial Inmobiliario',
-      description: '走近 Valeria Reggi：具备 API 房地产经纪人资格、持有西班牙“Perito Judicial Inmobiliario”房地产鉴定资格、租赁法专家。房地产行业经验六年以上，在黄金海岸与加拉夫为国际家庭和投资者提供独立、严谨的置业顾问服务。',
+      title: '关于我 — Valeria Reggi | 房地产经纪人 (API) 与房地产估值专家',
+      description: '走近 Valeria Reggi：具备 API 房地产经纪人资格、房地产估值专家（Perito Judicial Inmobiliario）、租赁法专家。房地产行业经验六年以上，在黄金海岸与加拉夫为国际家庭和投资者提供独立、严谨的置业顾问服务。',
     },
   }[currentLanguage];
 

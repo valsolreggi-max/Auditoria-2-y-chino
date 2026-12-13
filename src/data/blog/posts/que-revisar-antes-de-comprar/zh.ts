@@ -8,7 +8,7 @@ export const zh: BlogPostContent = {
   metaDescription:
     '持有西班牙房产鉴定资格的经纪人详解：看房时注意什么、何时请专业人员验房、支付定金前要核查哪些文件，帮助您在西班牙安心置业。',
   excerpt: '刚翻新的房子，可能比原样展示的房子藏着更多问题。四个步骤，让您在西班牙买房时清楚知道自己买的是什么。',
-  authorRole: '具备西班牙房地产经纪人（API）资格，持有西班牙“Perito Judicial Inmobiliario”房地产鉴定资格',
+  authorRole: '具备西班牙房地产经纪人（API）资格，房地产估值专家（Perito Judicial Inmobiliario）',
   readingTime: '阅读约 9 分钟',
   updatedLabel: '更新于 2026 年 11 月',
   blocks: [
@@ -26,7 +26,7 @@ export const zh: BlogPostContent = {
     },
     {
       type: 'p',
-      text: '我持有西班牙房地产鉴定资格（*Perito Judicial Inmobiliario*），我有一部分工作是在问题已经发生之后才开始的。这篇文章讲的恰恰相反：在您还能议价、要求出具报告或者放弃购买的时候，应该提前检查什么。我把它分成四个步骤，从您自己就能看到的，到只会出现在文件里的。',
+      text: '我是房地产估值专家（*Perito Judicial Inmobiliario*），我有一部分工作是在问题已经发生之后才开始的。这篇文章讲的恰恰相反：在您还能议价、要求出具报告或者放弃购买的时候，应该提前检查什么。我把它分成四个步骤，从您自己就能看到的，到只会出现在文件里的。',
     },
 
     { type: 'h2', text: '第一步：第一次看房——您自己能看到的' },
@@ -198,6 +198,10 @@ export const zh: BlogPostContent = {
     {
       type: 'p',
       text: '**您是年轻人，准备买第一套房？** 请阅读[年轻人在加泰罗尼亚买第一套房](https://www.goldencoastpropertyadvisory.com/zh/blog/catalonia-first-home-young-buyers)。',
+    },
+    {
+      type: 'p',
+      text: '**您是外国买家，想了解完整的购房流程吗？**从办理 NIE 到在公证处签约，我在[外国人在西班牙买房：完整流程](https://www.goldencoastpropertyadvisory.com/zh/blog/buying-home-spain-foreigner-step-by-step)中一步一步为您说明。',
     },
   ],
   summaryTitle: '要点回顾：支付定金之前',

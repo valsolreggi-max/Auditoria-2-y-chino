@@ -8,7 +8,7 @@ export const zh: BlogPostContent = {
   metaDescription:
     '在加泰罗尼亚，35岁或以下的购房者可按5%而不是10%缴纳房产转让税（ITP）。本文说明申请条件、房贷公共资助，以及需要准备多少自有资金。',
   excerpt: '如果您35岁或以下，买房时可能只需缴纳一半的税。我用简单的方式为您说明申请条件和房贷资助。',
-  authorRole: '具备西班牙房地产经纪人（API）资格，持有西班牙“Perito Judicial Inmobiliario”房地产鉴定资格',
+  authorRole: '具备西班牙房地产经纪人（API）资格，房地产估值专家（Perito Judicial Inmobiliario）',
   readingTime: '阅读约 6 分钟',
   updatedLabel: '更新于 2026 年 11 月',
   blocks: [

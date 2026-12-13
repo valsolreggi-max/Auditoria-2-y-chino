@@ -10,7 +10,7 @@ export const fr: BlogPostContent = {
     'À 35 ans ou moins, vous pouvez payer 5 % de droits de mutation en Catalogne au lieu de 10 %. Les conditions, les aides au prêt immobilier et l’apport nécessaire.',
   excerpt:
     'À 35 ans ou moins, vous pouvez payer la moitié de l’impôt sur l’achat. J’explique simplement les conditions et les aides au prêt immobilier.',
-  authorRole: 'Agente immobilière diplômée (API), qualification espagnole « Perito Judicial Inmobiliario »',
+  authorRole: 'Agente immobilière diplômée (API) et experte en évaluation immobilière (Perito Judicial Inmobiliario)',
   readingTime: '6 min de lecture',
   updatedLabel: 'Mis à jour en novembre 2026',
   blocks: [

@@ -184,7 +184,7 @@ export const TRANSLATIONS: Record<Language, Translations> = {
     },
     aboutValeria: {
       badge: 'The Person Behind Golden Coast',
-      title: 'Valeria Reggi · Property Advisor, Certified API & Perito Judicial Inmobiliario',
+      title: 'Valeria Reggi · Property Advisor, API & Property Valuation Expert',
       subtitle: 'More than six years guiding international families and investors toward safe property decisions in Spain.',
       quote: 'What is at stake is always much more than a property. It is a home for a family, a lifetime’s savings return, or the first step in a new country.',
       badge1Title: '6+ Years in Costa Dorada',
@@ -254,7 +254,7 @@ export const TRANSLATIONS: Record<Language, Translations> = {
     },
     aboutValeria: {
       badge: 'La Personne Derrière Golden Coast',
-      title: 'Valeria Reggi · Conseillère Immobilière, API & Perito Judicial Inmobiliario',
+      title: 'Valeria Reggi · Conseillère Immobilière, API & Experte en Évaluation Immobilière',
       subtitle: 'Plus de six ans à guider les familles et investisseurs internationaux dans leurs démarches immobilières en Espagne.',
       quote: 'Ce qui est en jeu va bien au-delà d’un simple bien immobilier. C’est un foyer pour une famille, le fruit de toute une vie ou le premier pas dans un nouveau pays.',
       badge1Title: '6+ Ans Costa Dorada',
@@ -324,7 +324,7 @@ export const TRANSLATIONS: Record<Language, Translations> = {
     },
     aboutValeria: {
       badge: 'Die Person Hinter Golden Coast',
-      title: 'Valeria Reggi · Immobilienberaterin, API & Perito Judicial Inmobiliario',
+      title: 'Valeria Reggi · Immobilienberaterin, API & Expertin für Immobilienbewertung',
       subtitle: 'Seit über sechs Jahren Begleiterin internationaler Familien und Investoren bei sicheren Immobilienentscheidungen in Spanien.',
       quote: 'Es geht immer um weit mehr als eine Immobilie. Es ist das Zuhause einer Familie, die Ersparnisse eines Lebens oder der erste Schritt in einem neuen Land.',
       badge1Title: '6+ Jahre Costa Dorada',

@@ -7,10 +7,10 @@ export const de: BlogPostContent = {
     'Von der Finanzierung bis zum Notartermin: was zu tun ist, in welcher Reihenfolge und was Sie vor der Reservierung erledigt haben sollten.',
   seoTitle: 'Immobilienkauf in Spanien: Ablauf, NIE und Kosten',
   metaDescription:
-    'Eine diplomierte Maklerin (API) und „Perito Judicial Inmobiliario“ erklärt den Ablauf: Finanzierung, NIE, Konto, Anzahlungsvertrag, Notar und Steuern.',
+    'Eine diplomierte Maklerin (API) und Expertin für Immobilienbewertung erklärt den Ablauf: Finanzierung, NIE, Konto, Anzahlungsvertrag, Notar und Steuern.',
   excerpt:
     'Finanzierung, NIE, spanisches Konto, Anzahlungsvertrag, Notar und Steuern: in welcher Reihenfolge Sie als EU-Bürger in Katalonien ein Haus kaufen – ohne böse Überraschungen.',
-  authorRole: 'Diplomierte Maklerin (API), spanische Qualifikation „Perito Judicial Inmobiliario“',
+  authorRole: 'Diplomierte Maklerin (API) und Expertin für Immobilienbewertung (Perito Judicial Inmobiliario)',
   readingTime: '11 Min. Lesezeit',
   updatedLabel: 'Aktualisiert im Dezember 2026',
   blocks: [

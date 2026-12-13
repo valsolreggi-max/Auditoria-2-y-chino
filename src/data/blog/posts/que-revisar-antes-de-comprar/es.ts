@@ -201,6 +201,10 @@ export const es: BlogPostContent = {
       type: 'p',
       text: '**¿Eres joven y vas a comprar tu primera vivienda?** Lee [Comprar tu primera vivienda en Cataluña siendo joven](https://www.goldencoastpropertyadvisory.com/blog/comprar-primera-vivienda-cataluna-joven).',
     },
+    {
+      type: 'p',
+      text: '**¿Eres extranjero y quieres conocer el proceso de compra completo?** Te lo explico paso a paso, del NIE a la firma ante notario, en [Comprar una casa en España siendo europeo](https://www.goldencoastpropertyadvisory.com/blog/comprar-casa-en-espana-siendo-extranjero-europeo).',
+    },
   ],
   summaryTitle: 'En resumen, antes de las arras',
   summary: [

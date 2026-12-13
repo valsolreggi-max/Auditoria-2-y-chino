@@ -301,7 +301,7 @@ export const FAQ_I18N: Record<Language, FAQPageContent> = {
           {
             id: 6,
             question: '6. How do you calculate the real market value of my home so I can sell it at the best price?',
-            answerIntroduction: 'Unlike the automatic valuations on property portals, which are based on inflated asking prices, I combine my training as a qualified estate agent (API) and holder of the Spanish “Perito Judicial Inmobiliario” qualification (real estate expert) with a comparative analysis of real completed transactions recorded at the Land Registry. I assess the technical condition, legal status, energy efficiency and active solvent demand to set a competitive price that maximises your return without leaving the property stuck on the market.',
+            answerIntroduction: 'Unlike the automatic valuations on property portals, which are based on inflated asking prices, I combine my training as a qualified estate agent (API) and property valuation expert (Perito Judicial Inmobiliario) with a comparative analysis of real completed transactions recorded at the Land Registry. I assess the technical condition, legal status, energy efficiency and active solvent demand to set a competitive price that maximises your return without leaving the property stuck on the market.',
           },
           {
             id: 7,
@@ -465,7 +465,7 @@ export const FAQ_I18N: Record<Language, FAQPageContent> = {
           {
             id: 6,
             question: '6. Wie ermitteln Sie den tatsächlichen Marktwert meiner Wohnung, damit ich sie zum besten Preis verkaufe?',
-            answerIntroduction: 'Anders als die automatischen Bewertungen von Immobilienportalen, die auf überhöhten Angebotspreisen beruhen, verbinde ich meine spanische Qualifikation „Perito Judicial Inmobiliario“ (Immobiliengutachten) und mein Diplom als Immobilienmaklerin (API) mit einer Vergleichsanalyse tatsächlich abgeschlossener, im Grundbuch eingetragener Verkäufe. Ich bewerte den technischen Zustand, die rechtliche Situation, die Energieeffizienz und die aktive zahlungsfähige Nachfrage, um einen wettbewerbsfähigen Preis festzulegen, der den Ertrag maximiert, ohne dass die Immobilie lange auf dem Markt bleibt.',
+            answerIntroduction: 'Anders als die automatischen Bewertungen von Immobilienportalen, die auf überhöhten Angebotspreisen beruhen, verbinde ich meine Ausbildung als Expertin für Immobilienbewertung (Perito Judicial Inmobiliario) und mein Diplom als Immobilienmaklerin (API) mit einer Vergleichsanalyse tatsächlich abgeschlossener, im Grundbuch eingetragener Verkäufe. Ich bewerte den technischen Zustand, die rechtliche Situation, die Energieeffizienz und die aktive zahlungsfähige Nachfrage, um einen wettbewerbsfähigen Preis festzulegen, der den Ertrag maximiert, ohne dass die Immobilie lange auf dem Markt bleibt.',
           },
           {
             id: 7,
@@ -629,7 +629,7 @@ export const FAQ_I18N: Record<Language, FAQPageContent> = {
           {
             id: 6,
             question: '6. Comment calculez-vous la valeur réelle de mon logement pour le vendre au meilleur prix ?',
-            answerIntroduction: 'Contrairement aux estimations automatiques des portails immobiliers, fondées sur des prix affichés gonflés, j’associe ma qualification espagnole « Perito Judicial Inmobiliario » (expertise immobilière) et mon diplôme d’agente immobilière (API) à une analyse comparative des ventes réellement conclues et inscrites au registre de la propriété. J’évalue l’état technique, la situation juridique, la performance énergétique et la demande solvable active afin de fixer un prix compétitif qui maximise votre rendement sans que le bien reste bloqué sur le marché.',
+            answerIntroduction: 'Contrairement aux estimations automatiques des portails immobiliers, fondées sur des prix affichés gonflés, j’associe ma formation d’experte en évaluation immobilière (Perito Judicial Inmobiliario) et mon diplôme d’agente immobilière (API) à une analyse comparative des ventes réellement conclues et inscrites au registre de la propriété. J’évalue l’état technique, la situation juridique, la performance énergétique et la demande solvable active afin de fixer un prix compétitif qui maximise votre rendement sans que le bien reste bloqué sur le marché.',
           },
           {
             id: 7,
@@ -793,7 +793,7 @@ export const FAQ_I18N: Record<Language, FAQPageContent> = {
           {
             id: 6,
             question: '6. 您如何评估我房子的真实市场价值，以便卖出最好的价格？',
-            answerIntroduction: '房产门户网站的自动估价往往基于被抬高的挂牌价，而我结合自己的西班牙房地产鉴定资格（Perito Judicial Inmobiliario）和房地产经纪人（API）资格，对比不动产登记处（Registro de la Propiedad）中真实成交的交易。我会评估房屋的技术状况、法律状况、能源效率以及具有实际购买力的需求，从而定出有竞争力的价格，在不让房子滞销的前提下实现最大收益。',
+            answerIntroduction: '房产门户网站的自动估价往往基于被抬高的挂牌价，而我结合自己作为房地产估值专家（Perito Judicial Inmobiliario）的专业能力和房地产经纪人（API）资格，对比不动产登记处（Registro de la Propiedad）中真实成交的交易。我会评估房屋的技术状况、法律状况、能源效率以及具有实际购买力的需求，从而定出有竞争力的价格，在不让房子滞销的前提下实现最大收益。',
           },
           {
             id: 7,

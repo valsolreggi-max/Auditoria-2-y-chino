@@ -380,7 +380,7 @@ export const SERVICES_I18N: Record<Language, ServicesPageContent> = {
           {
             step: '04',
             title: 'End-to-End Advisory',
-            desc: 'As a qualified estate agent (API) and holder of the Spanish “Perito Judicial Inmobiliario” qualification (real estate expert), I offer expert oversight so you lease with serenity.',
+            desc: 'As a qualified estate agent (API) and property valuation expert (Perito Judicial Inmobiliario), I offer expert oversight so you lease with serenity.',
           },
         ],
         closing: 'Every seasonal lease is different. Let us discuss your property and find the approach that suits it best.',
@@ -431,7 +431,7 @@ export const SERVICES_I18N: Record<Language, ServicesPageContent> = {
           {
             step: '01',
             title: 'Technical Valuation',
-            desc: 'As a qualified estate agent (API) and holder of the Spanish “Perito Judicial Inmobiliario” qualification (real estate expert), I establish an authoritative market assessment and positioning.',
+            desc: 'As a qualified estate agent (API) and property valuation expert (Perito Judicial Inmobiliario), I establish an authoritative market assessment and positioning.',
           },
           {
             step: '02',
@@ -527,7 +527,7 @@ export const SERVICES_I18N: Record<Language, ServicesPageContent> = {
         title: 'Property valuation reports',
         headline: 'Home valuations for inheritances, divorces, co-owner disputes and court proceedings.',
         intro:
-          'When you need to know what a home is worth and have it in writing, a clear, well-reasoned report makes all the difference. As the holder of the Spanish “Perito Judicial Inmobiliario” qualification (real estate expert), I prepare valuation reports for individuals and their lawyers, including as the valuer instructed by one of the parties in court proceedings.',
+          'When you need to know what a home is worth and have it in writing, a clear, well-reasoned report makes all the difference. As a property valuation expert (Perito Judicial Inmobiliario), I prepare valuation reports for individuals and their lawyers, including as the valuer instructed by one of the parties in court proceedings.',
         steps: [
           {
             step: '01',
@@ -682,7 +682,7 @@ export const SERVICES_I18N: Record<Language, ServicesPageContent> = {
           {
             step: '01',
             title: 'Gutachterliche Wertermittlung',
-            desc: 'Als API mit der spanischen Qualifikation „Perito Judicial Inmobiliario“ erstelle ich eine fundierte Wertermittlung für die optimale Positionierung.',
+            desc: 'Als API und Expertin für Immobilienbewertung (Perito Judicial Inmobiliario) erstelle ich eine fundierte Wertermittlung für die optimale Positionierung.',
           },
           {
             step: '02',
@@ -778,7 +778,7 @@ export const SERVICES_I18N: Record<Language, ServicesPageContent> = {
         title: 'Wertgutachten für Immobilien',
         headline: 'Immobilienbewertungen für Erbschaften, Scheidungen, Aufteilungen unter Miteigentümern und Gerichtsverfahren.',
         intro:
-          'Wenn der Wert einer Immobilie feststehen und schriftlich festgehalten werden muss, macht ein klares, gut begründetes Gutachten den Unterschied. Mit der spanischen Qualifikation „Perito Judicial Inmobiliario“ erstelle ich Wertgutachten für Privatpersonen und ihre Anwälte, auch als Parteigutachterin in einem Gerichtsverfahren.',
+          'Wenn der Wert einer Immobilie feststehen und schriftlich festgehalten werden muss, macht ein klares, gut begründetes Gutachten den Unterschied. Als Expertin für Immobilienbewertung (Perito Judicial Inmobiliario) erstelle ich Wertgutachten für Privatpersonen und ihre Anwälte, auch als Parteigutachterin in einem Gerichtsverfahren.',
         steps: [
           {
             step: '01',
@@ -882,7 +882,7 @@ export const SERVICES_I18N: Record<Language, ServicesPageContent> = {
           {
             step: '04',
             title: 'Conseil expert API',
-            desc: 'En tant qu’agente immobilière diplômée (API) et titulaire de la qualification « Perito Judicial Inmobiliario », je veille à ce que le contrat respecte la réglementation en vigueur du début à la fin.',
+            desc: 'En tant qu’agente immobilière diplômée (API) et experte en évaluation immobilière (Perito Judicial Inmobiliario), je veille à ce que le contrat respecte la réglementation en vigueur du début à la fin.',
           },
         ],
         closing: 'Chaque location a ses spécificités. Parlons de votre bien pour définir la meilleure approche.',
@@ -1029,7 +1029,7 @@ export const SERVICES_I18N: Record<Language, ServicesPageContent> = {
         title: 'Rapports d’expertise immobilière',
         headline: 'Évaluations de logements pour successions, divorces, partages entre copropriétaires et procédures judiciaires.',
         intro:
-          'Lorsqu’il faut connaître la valeur d’un logement et la consigner par écrit, un rapport clair et bien argumenté fait la différence. Titulaire de la qualification espagnole « Perito Judicial Inmobiliario », je réalise des rapports d’évaluation pour les particuliers et leurs avocats, y compris en tant qu’experte de partie dans une procédure judiciaire.',
+          'Lorsqu’il faut connaître la valeur d’un logement et la consigner par écrit, un rapport clair et bien argumenté fait la différence. Experte en évaluation immobilière (Perito Judicial Inmobiliario), je réalise des rapports d’évaluation pour les particuliers et leurs avocats, y compris en tant qu’experte de partie dans une procédure judiciaire.',
         steps: [
           {
             step: '01',
@@ -1133,7 +1133,7 @@ export const SERVICES_I18N: Record<Language, ServicesPageContent> = {
           {
             step: '04',
             title: '全程陪伴您',
-            desc: '作为持有西班牙“Perito Judicial Inmobiliario”房地产鉴定资格的房地产经纪人（API），我为您提供个性化的咨询，让您安心、有保障地出租。',
+            desc: '作为房地产经纪人（API）和房地产估值专家（Perito Judicial Inmobiliario），我为您提供个性化的咨询，让您安心、有保障地出租。',
           },
         ],
         closing: '每一次出租都不一样。告诉我您的情况，我会准备最适合您房子的解决方案。',
@@ -1184,7 +1184,7 @@ export const SERVICES_I18N: Record<Language, ServicesPageContent> = {
           {
             step: '01',
             title: '为您的房产估价',
-            desc: '作为持有西班牙“Perito Judicial Inmobiliario”房地产鉴定资格的房地产经纪人（API），我会进行技术估价，帮您确定最佳的市场定位。',
+            desc: '作为房地产经纪人（API）和房地产估值专家（Perito Judicial Inmobiliario），我会进行技术估价，帮您确定最佳的市场定位。',
           },
           {
             step: '02',
@@ -1280,7 +1280,7 @@ export const SERVICES_I18N: Record<Language, ServicesPageContent> = {
         title: '房地产估价报告',
         headline: '为继承、离婚、共有人分割及诉讼程序提供房产估价。',
         intro:
-          '当需要明确一套房子的价值并以书面形式呈现时，一份清晰、论证充分的报告至关重要。我具备西班牙“Perito Judicial Inmobiliario”房地产鉴定资格，为个人及其律师出具房产估价报告，也可在诉讼中作为一方当事人委托的估价人。',
+          '当需要明确一套房子的价值并以书面形式呈现时，一份清晰、论证充分的报告至关重要。我是房地产估值专家（Perito Judicial Inmobiliario），为个人及其律师出具房产估价报告，也可在诉讼中作为一方当事人委托的估价人。',
         steps: [
           {
             step: '01',

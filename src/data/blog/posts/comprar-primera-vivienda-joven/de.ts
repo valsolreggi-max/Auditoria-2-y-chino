@@ -10,7 +10,7 @@ export const de: BlogPostContent = {
     'Mit 35 Jahren oder jünger zahlen Sie in Katalonien unter Umständen 5 % statt 10 % Grunderwerbsteuer. Voraussetzungen, Hilfen für die Hypothek und nötiges Eigenkapital.',
   excerpt:
     'Mit 35 Jahren oder jünger können Sie die Hälfte der Steuer auf den Kauf sparen. Ich erkläre die Voraussetzungen und die Hilfen für die Hypothek in einfachen Worten.',
-  authorRole: 'Diplomierte Maklerin (API), spanische Qualifikation „Perito Judicial Inmobiliario“',
+  authorRole: 'Diplomierte Maklerin (API) und Expertin für Immobilienbewertung (Perito Judicial Inmobiliario)',
   readingTime: '6 Min. Lesezeit',
   updatedLabel: 'Aktualisiert im November 2026',
   blocks: [

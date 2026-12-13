@@ -10,7 +10,7 @@ export const en: BlogPostContent = {
     'If you are 35 or under, you may pay 5% property transfer tax in Catalonia instead of 10%. The requirements, the mortgage help available and the savings you need.',
   excerpt:
     'If you are 35 or under, you may pay half the tax on your purchase. I explain the requirements and the mortgage help in plain language.',
-  authorRole: 'Qualified estate agent (API) and Spanish “Perito Judicial Inmobiliario” (real estate expert qualification)',
+  authorRole: 'Qualified estate agent (API) and property valuation expert (Perito Judicial Inmobiliario)',
   readingTime: '6 min read',
   updatedLabel: 'Updated November 2026',
   blocks: [

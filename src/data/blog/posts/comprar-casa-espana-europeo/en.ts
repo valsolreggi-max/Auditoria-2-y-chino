@@ -10,7 +10,7 @@ export const en: BlogPostContent = {
     'A qualified Spanish estate agent (API) explains how EU citizens buy a home in Spain, step by step: mortgage, NIE, bank, deposit contract, notary and taxes.',
   excerpt:
     'Mortgage, NIE, Spanish bank account, deposit contract, notary and taxes: the order in which an EU citizen buys a home in Catalonia, without surprises.',
-  authorRole: 'Qualified estate agent (API) and Spanish “Perito Judicial Inmobiliario” (real estate expert qualification)',
+  authorRole: 'Qualified estate agent (API) and property valuation expert (Perito Judicial Inmobiliario)',
   readingTime: '11 min read',
   updatedLabel: 'Updated December 2026',
   blocks: [

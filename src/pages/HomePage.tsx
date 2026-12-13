@@ -23,10 +23,10 @@ export const HomePage: React.FC = () => {
 
   const descriptions: Record<string, string> = {
     es: 'Asesoría inmobiliaria boutique en Costa Dorada y Garraf por Valeria Reggi, API diplomada y Perito Judicial Inmobiliario. Acompañamiento honesto e integral en compraventa, inversión y relocation.',
-    en: 'Boutique real estate advisory in Costa Dorada and Garraf by Valeria Reggi, qualified estate agent (API) and Perito Judicial Inmobiliario. Tailored guidance for property purchase, sales and relocation.',
-    de: 'Boutique-Immobilienberatung an der Costa Dorada und im Garraf durch Valeria Reggi, diplomierte Maklerin (API), spanische Qualifikation „Perito Judicial Inmobiliario“.',
-    fr: 'Conseil immobilier boutique sur la Costa Dorada et le Garraf par Valeria Reggi, agente immobilière diplômée (API), qualification espagnole « Perito Judicial Inmobiliario ».',
-    zh: '加拉夫海滨与黄金海岸精品房地产咨询，由具备西班牙房地产经纪人（API）资格、持有西班牙“Perito Judicial Inmobiliario”房地产鉴定资格的 Valeria Reggi 主理，为您提供客观、独立且高度私密的海外置业与资产伴护。',
+    en: 'Boutique real estate advisory in Costa Dorada and Garraf by Valeria Reggi, qualified estate agent (API) and property valuation expert (Perito Judicial Inmobiliario). Tailored guidance for property purchase, sales and relocation.',
+    de: 'Boutique-Immobilienberatung an der Costa Dorada und im Garraf durch Valeria Reggi, diplomierte Maklerin (API) und Expertin für Immobilienbewertung (Perito Judicial Inmobiliario).',
+    fr: 'Conseil immobilier boutique sur la Costa Dorada et le Garraf par Valeria Reggi, agente immobilière diplômée (API) et experte en évaluation immobilière (Perito Judicial Inmobiliario).',
+    zh: '加拉夫海滨与黄金海岸精品房地产咨询，由具备西班牙房地产经纪人（API）资格的房地产估值专家（Perito Judicial Inmobiliario） Valeria Reggi 主理，为您提供客观、独立且高度私密的海外置业与资产伴护。',
   };
 
   return (

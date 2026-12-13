@@ -7,10 +7,10 @@ export const fr: BlogPostContent = {
     'Du prêt immobilier à la signature chez le notaire : quoi faire, dans quel ordre, et que préparer avant de réserver.',
   seoTitle: 'Acheter en Espagne quand on est européen : les étapes',
   metaDescription:
-    'Une agente immobilière diplômée (API) et « Perito Judicial Inmobiliario » explique l’achat en Espagne : prêt, NIE, compte, arras, notaire et impôts.',
+    'Une agente immobilière diplômée (API) et experte en évaluation immobilière explique l’achat en Espagne : prêt, NIE, compte, arras, notaire et impôts.',
   excerpt:
     'Prêt, NIE, compte bancaire espagnol, contrat d’arrhes, notaire et impôts : l’ordre dans lequel un citoyen européen achète un logement en Catalogne, sans mauvaises surprises.',
-  authorRole: 'Agente immobilière diplômée (API), qualification espagnole « Perito Judicial Inmobiliario »',
+  authorRole: 'Agente immobilière diplômée (API) et experte en évaluation immobilière (Perito Judicial Inmobiliario)',
   readingTime: '11 min de lecture',
   updatedLabel: 'Mis à jour en décembre 2026',
   blocks: [
