@@ -5,7 +5,7 @@ export const en: BlogPostContent = {
   title: 'Non-resident tax in Spain: what you pay every year on a home you don’t rent out',
   subtitle:
     'What a foreign owner pays each year on a home in Spain that is not rented out, when it is due, what changes from 2027 and what happens if it was never paid.',
-  seoTitle: 'Spain non-resident tax on your home (modelo 210)',
+  seoTitle: 'Spain non-resident property tax: deadlines and 2027 changes',
   metaDescription:
     'If you live abroad and own a home in Spain that you don’t rent out, you pay a tax on it every year. What it is, deadlines, 2027 changes and unpaid years.',
   excerpt:
@@ -16,7 +16,7 @@ export const en: BlogPostContent = {
   blocks: [
     {
       type: 'p',
-      text: 'This morning, when I got up, I read [a notice from the Spanish Tax Agency](https://sede.agenciatributaria.gob.es/Sede/en_gb/no-residentes/irnr-sin-establecimiento-permanente/declaracion-irnr-sin-establecimiento-permanente/modelo-plazo-declaracion.html) about the new deadlines for **Non-Resident Income Tax** (Impuesto sobre la Renta de No Residentes).',
+      text: 'This morning, when I got up, I read [an update from the Spanish Tax Agency](https://sede.agenciatributaria.gob.es/Sede/en_gb/no-residentes/irnr-sin-establecimiento-permanente/declaracion-irnr-sin-establecimiento-permanente/modelo-plazo-declaracion.html) about the new deadlines for **Non-Resident Income Tax** (Impuesto sobre la Renta de No Residentes).',
     },
     {
       type: 'p',
@@ -32,7 +32,7 @@ export const en: BlogPostContent = {
     },
     {
       type: 'p',
-      text: 'That is why I wanted to write this article, to tell you in simple terms what this tax is, when it is due and what is worth checking. It applies all over Spain. I work between Sitges and Calafell, so if your home is in this area, send me a message and I will send you the percentage for each town, the ones that apply up to the 2026 tax year.',
+      text: 'That is why I wanted to write this article, to tell you in simple terms what this tax is, when it is due and what is worth checking. It applies all over Spain. I work between Sitges and Calafell, so if your home is in this area, send me a message and I will send you the percentages for each town, which apply up to the 2026 tax year.',
     },
     {
       type: 'p',
@@ -42,7 +42,7 @@ export const en: BlogPostContent = {
     { type: 'h2', text: 'What this tax is and who has to pay it' },
     {
       type: 'p',
-      text: 'If you live outside Spain and own a home here that you don’t rent out, the Spanish Tax Agency considers that the home has a value for you even though it brings you no income, because you can use it whenever you want. So it assigns it an income that does not really exist, a notional income, and charges you a tax on it. The Tax Agency calls this notional income **deemed income** (renta imputada), and the tax on it is **Non-Resident Income Tax**.',
+      text: 'If you live outside Spain and own a home here that you don’t rent out, the Spanish Tax Agency considers that the home has a value for you even though it brings you no income, because you can use it whenever you want. So it assigns it an income that does not really exist, a notional income, and charges you a tax on it. The Tax Agency calls this notional income **deemed income** (renta imputada), and the tax on it is **Non-Resident Income Tax**, which most people simply call the non-resident tax.',
     },
     { type: 'p', text: 'It applies to you if these three things are true.' },
     {
@@ -115,7 +115,7 @@ export const en: BlogPostContent = {
     {
       type: 'ul',
       items: [
-        '**The Tax Agency can claim what you did not pay for four years.** After that, the debt becomes time-barred (prescripción), which means it expires. If those four years pass and the Tax Agency has not claimed it, it can no longer do so. Each year counts separately. For example, the 2022 tax could be paid until 31 December 2023, and the Tax Agency can claim it until 31 December 2027. After that date, that year is time-barred and can no longer be claimed.',
+        '**The Tax Agency has four years to claim what you did not pay.** After that, the debt becomes time-barred (prescripción), which means it expires. If those four years pass and the Tax Agency has not claimed it, it can no longer do so. Each year counts separately. For example, the 2022 tax could be paid until 31 December 2023, and the Tax Agency can claim it until 31 December 2027. After that date, that year is time-barred and can no longer be claimed.',
         '**The period starts again if the Tax Agency contacts you.** If during those four years it notifies you of any action on this tax, or if you yourself file something to pay it, the four years start counting again from zero.',
         '**A year that will become time-barred is not risk-free in the meantime.** During those four years, for whatever reason, the Tax Agency can review your situation and notice that some years are unpaid.',
         '**If you sort it out yourself before the Tax Agency asks, it costs less.** You pay what you owed plus a small surcharge for the delay, which grows with every month that passes. There is no fine.',

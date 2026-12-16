@@ -5,7 +5,7 @@ export const de: BlogPostContent = {
   title: 'Nichtresidentensteuer in Spanien: was Sie jedes Jahr für Ihr Haus zahlen, wenn Sie es nicht vermieten',
   subtitle:
     'Was ein Ausländer jedes Jahr für ein nicht vermietetes Haus in Spanien zahlt, wann die Steuer fällig ist, was sich ab 2027 ändert und was passiert, wenn sie nie bezahlt wurde.',
-  seoTitle: 'Nichtresidentensteuer Spanien für Ihr Haus (Modelo 210)',
+  seoTitle: 'Nichtresidentensteuer Spanien: Fristen, 2027 und Verjährung',
   metaDescription:
     'Wer im Ausland lebt und in Spanien ein nicht vermietetes Haus besitzt, zahlt jedes Jahr eine Steuer. Was sie ist, Fristen, Änderungen 2027 und Verjährung.',
   excerpt:
@@ -16,11 +16,11 @@ export const de: BlogPostContent = {
   blocks: [
     {
       type: 'p',
-      text: 'Heute Morgen habe ich nach dem Aufstehen [eine Mitteilung der spanischen Steuerbehörde](https://sede.agenciatributaria.gob.es/Sede/todas-gestiones/impuestos-tasas/impuesto-sobre-renta-no-residentes/modelo-210-irnr______a-no-residentes-permanente_/nota-modificaciones-plazos-presentacion-modelo-210.html) über die neuen Fristen der **Einkommensteuer für Nichtresidenten** gelesen, auf Spanisch Impuesto sobre la Renta de No Residentes.',
+      text: 'Heute Morgen habe ich nach dem Aufstehen [eine Mitteilung der spanischen Steuerbehörde](https://sede.agenciatributaria.gob.es/Sede/todas-gestiones/impuestos-tasas/impuesto-sobre-renta-no-residentes/modelo-210-irnr______a-no-residentes-permanente_/nota-modificaciones-plazos-presentacion-modelo-210.html) über die neuen Fristen der **Nichtresidentensteuer** gelesen, der Einkommensteuer für Nichtresidenten (Impuesto sobre la Renta de No Residentes).',
     },
     {
       type: 'p',
-      text: 'Ich habe sofort an meine ausländischen Kunden gedacht, und an alle Ausländer, die in Spanien ein Haus kaufen, ohne zu wissen, dass sie nach dem Kauf jedes Jahr diese Steuer zahlen müssen.',
+      text: 'Ich habe sofort an meine ausländischen Kunden gedacht und an alle Ausländer, die in Spanien ein Haus kaufen, ohne zu wissen, dass sie nach dem Kauf jedes Jahr diese Steuer zahlen müssen.',
     },
     {
       type: 'p',
@@ -49,8 +49,8 @@ export const de: BlogPostContent = {
       type: 'ul',
       items: [
         '**Sie leben außerhalb Spaniens.** Das heißt, Ihr steuerlicher Wohnsitz, also das Land, in dem Sie Ihre Steuern erklären, liegt woanders.',
-        '**Sie besitzen eine Wohnung oder ein Haus in Spanien**, ob Sie es selbst nutzen oder ob es leer steht.',
-        '**Sie vermieten es nicht**, oder nur einen Teil des Jahres.',
+        '**Sie besitzen eine Wohnimmobilie in Spanien**, ob Sie sie selbst nutzen oder ob sie leer steht.',
+        '**Sie vermieten sie nicht**, oder nur einen Teil des Jahres.',
       ],
     },
     {
@@ -107,7 +107,7 @@ export const de: BlogPostContent = {
       text: 'Die Mieteinnahmen sind etwas anderes. Sie werden getrennt erklärt, ebenfalls mit dem Modelo 210, und haben eigene Fristen.',
     },
 
-    { type: 'h2', text: 'Wenn Sie die Steuer nie gezahlt haben: was sagt das Gesetz?' },
+    { type: 'h2', text: 'Nichtresidentensteuer nie bezahlt? Was sagt das Gesetz?' },
     {
       type: 'p',
       text: 'Das kann vorkommen, vor allem, wenn Ihnen beim Kauf niemand von dieser Steuer erzählt hat. Das sagt das Gesetz.',

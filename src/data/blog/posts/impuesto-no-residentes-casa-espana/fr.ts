@@ -4,8 +4,8 @@ export const fr: BlogPostContent = {
   slug: 'impot-non-resident-espagne-residence-secondaire',
   title: 'Impôt des non-résidents en Espagne : ce que vous payez chaque année pour votre maison si vous ne la louez pas',
   subtitle:
-    'Ce qu’un étranger paie chaque année pour une maison en Espagne qu’il ne loue pas, quand il faut le payer, ce qui change à partir de 2027 et ce qui se passe s’il n’a jamais été payé.',
-  seoTitle: 'Impôt non-résident en Espagne pour votre maison (modelo 210)',
+    'Ce qu’un étranger paie chaque année pour sa résidence secondaire en Espagne s’il ne la loue pas, quand il faut le payer, ce qui change à partir de 2027 et ce qui se passe s’il n’a jamais été payé.',
+  seoTitle: 'Impôt non-résident en Espagne : délais, 2027 et années impayées',
   metaDescription:
     'Si vous vivez à l’étranger et avez en Espagne une maison non louée, vous payez un impôt chaque année. Ce que c’est, délais, changements en 2027, années impayées.',
   excerpt:
@@ -32,7 +32,7 @@ export const fr: BlogPostContent = {
     },
     {
       type: 'p',
-      text: 'C’est pour cela que j’ai voulu écrire cet article, pour vous expliquer simplement ce qu’est cet impôt, quand il faut le payer et ce qu’il vaut la peine de vérifier. Il s’applique dans toute l’Espagne. Je travaille entre Sitges et Calafell, donc si votre maison se trouve dans cette zone, envoyez-moi un message et je vous transmets le pourcentage de chaque commune, celui qui s’applique jusqu’à l’année 2026.',
+      text: 'C’est pour cela que j’ai voulu écrire cet article, pour vous expliquer simplement ce qu’est cet impôt, quand il faut le payer et ce qu’il vaut la peine de vérifier. Il s’applique dans toute l’Espagne. Je travaille entre Sitges et Calafell, donc si votre maison se trouve dans cette zone, envoyez-moi un message et je vous transmets les pourcentages de chaque commune, ceux qui s’appliquent jusqu’à l’année 2026.',
     },
     {
       type: 'p',
@@ -42,7 +42,7 @@ export const fr: BlogPostContent = {
     { type: 'h2', text: 'Ce qu’est cet impôt et qui doit le payer' },
     {
       type: 'p',
-      text: 'Si vous vivez hors d’Espagne et possédez ici une maison que vous ne louez pas, l’administration fiscale considère que cette maison a une valeur pour vous, même si elle ne vous rapporte rien, parce que vous pouvez l’utiliser quand vous voulez. Elle lui attribue donc un revenu qui n’existe pas vraiment, un revenu fictif, et vous fait payer un impôt dessus. Ce revenu fictif s’appelle **revenu imputé** (renta imputada), et l’impôt correspondant est l’**impôt sur le revenu des non-résidents**.',
+      text: 'Si vous vivez hors d’Espagne et possédez ici une maison que vous ne louez pas, l’administration fiscale considère que cette maison a une valeur pour vous, même si elle ne vous rapporte rien, parce que vous pouvez l’utiliser quand vous voulez. Elle lui attribue donc un revenu qui n’existe pas vraiment, un revenu fictif, et vous fait payer un impôt dessus. Ce revenu fictif s’appelle **revenu imputé** (renta imputada), et l’impôt correspondant est l’**impôt sur le revenu des non-résidents**, que beaucoup appellent simplement la taxe de non-résident.',
     },
     { type: 'p', text: 'Il vous concerne si ces trois conditions sont réunies.' },
     {
@@ -115,7 +115,7 @@ export const fr: BlogPostContent = {
     {
       type: 'ul',
       items: [
-        '**L’administration peut vous réclamer ce que vous n’avez pas payé pendant quatre ans.** Ensuite, la dette est prescrite (prescripción), c’est-à-dire qu’elle s’éteint. Si ces quatre ans passent sans réclamation, l’administration ne peut plus le faire. Chaque année compte séparément. Par exemple, l’impôt de 2022 pouvait être payé jusqu’au 31 décembre 2023, et l’administration peut le réclamer jusqu’au 31 décembre 2027. Après cette date, cette année est prescrite et ne peut plus être réclamée.',
+        '**L’administration a quatre ans pour vous réclamer ce que vous n’avez pas payé.** Ensuite, la dette est prescrite (prescripción), c’est-à-dire qu’elle s’éteint. Si ces quatre ans passent sans réclamation, l’administration ne peut plus le faire. Chaque année compte séparément. Par exemple, l’impôt de 2022 pouvait être payé jusqu’au 31 décembre 2023, et l’administration peut le réclamer jusqu’au 31 décembre 2027. Après cette date, cette année est prescrite et ne peut plus être réclamée.',
         '**Le délai repart à zéro si l’administration vous contacte.** Si pendant ces quatre ans elle vous notifie une démarche concernant cet impôt, ou si vous déposez vous-même quelque chose pour le payer, les quatre ans recommencent depuis le début.',
         '**Qu’une année finisse par être prescrite ne veut pas dire qu’il n’y a aucun risque en attendant.** Pendant ces quatre ans, pour une raison quelconque, l’administration peut examiner votre situation et s’apercevoir que des années manquent.',
         '**Si vous régularisez vous-même avant que l’administration le demande, cela coûte moins cher.** Vous payez ce que vous deviez plus une petite majoration pour le retard, qui augmente chaque mois. Il n’y a pas d’amende.',
