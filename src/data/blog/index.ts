@@ -4,6 +4,13 @@ import photoInquilinaBalcon from '../../assets/images/inquilina_balcon_notificac
 import photoCasaInteriorCocina from '../../assets/images/casa_interior_cocina_1786745865467.webp';
 import photoParejaJoven from '../../assets/images/pareja_joven_primera_vivienda.webp';
 import photoParejaEuropea from '../../assets/images/pareja_europea_compra_espana.webp';
+import photoBlog5 from '../../assets/images/casa_ladera_impuesto_no_residentes.webp';
+
+import { es as post5Es } from './posts/impuesto-no-residentes-casa-espana/es';
+import { en as post5En } from './posts/impuesto-no-residentes-casa-espana/en';
+import { de as post5De } from './posts/impuesto-no-residentes-casa-espana/de';
+import { fr as post5Fr } from './posts/impuesto-no-residentes-casa-espana/fr';
+import { zh as post5Zh } from './posts/impuesto-no-residentes-casa-espana/zh';
 
 import { es as post4Es } from './posts/comprar-casa-espana-europeo/es';
 import { en as post4En } from './posts/comprar-casa-espana-europeo/en';
@@ -37,6 +44,20 @@ export type { BlogPost, BlogPostContent, BlogBlock, BlogSource } from './types';
  * por idioma y añadirlo al principio de esta lista.
  */
 export const BLOG_POSTS: BlogPost[] = [
+  {
+    id: 'impuesto-no-residentes-casa-espana',
+    datePublished: '2026-12-16',
+    dateModified: '2026-12-16',
+    image: photoBlog5,
+    imageAlt: {
+      es: 'Casa de montaña con persianas verdes, muro de piedra y pinos, en una zona residencial de la costa de Tarragona, con el mar al fondo',
+      en: 'Hillside house with green shutters, a stone wall and pine trees in a residential area on the Costa Daurada, with the sea in the distance',
+      de: 'Haus am Hang mit grünen Fensterläden, Natursteinmauer und Pinien in einem Wohngebiet an der Costa Daurada, im Hintergrund das Meer',
+      fr: 'Maison sur la colline avec volets verts, mur en pierre et pins parasols dans un quartier résidentiel de la Costa Daurada, la mer au loin',
+      zh: '金海岸住宅区山坡上的一栋房子，绿色百叶窗、石墙和松树，远处是大海',
+    },
+    content: { es: post5Es, en: post5En, de: post5De, fr: post5Fr, zh: post5Zh },
+  },
   {
     id: 'comprar-casa-espana-europeo',
     datePublished: '2026-12-13',
